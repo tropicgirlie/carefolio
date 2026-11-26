@@ -3,8 +3,15 @@ import { breakdown } from './careScore';
 import type { Company } from '../data/carefolio-companies';
 
 type Finding = { status: string; value: boolean | number | null; note: string; source_urls: string[]; value_basis?: string };
-type Review = { id: string; reviewed_at: string; summary: string; signals: Record<string, Finding> };
+type Review = { id: string; searched: boolean; reviewed_at: string; summary: string; signals: Record<string, Finding> };
 const byId = new Map((reviews as Review[]).map(review => [review.id, review]));
+
+const reviewFields = [
+  'maternity_leave_weeks', 'paternity_leave_weeks', 'ivf_coverage', 'fertility_support',
+  'childcare_support', 'caregiver_leave', 'adoption_support', 'learning_budget',
+  'health_insurance', 'menopause_support', 'period_leave', 'return_to_work_program',
+  'equal_pay_audited', 'pay_transparency', 'mental_health_budget', 'women_leadership_percent',
+] as const satisfies readonly (keyof Company)[];
 
 const numericSignals = new Set([
   'maternity_leave_weeks',
@@ -16,6 +23,26 @@ function neutralValue(field: string) {
   return numericSignals.has(field) ? null : false;
 }
 
+function hasReviewedSignals(review: Review, company: Company) {
+  return review.searched
+    && /^\d{4}-\d{2}-\d{2}$/.test(review.reviewed_at)
+    && Number.isFinite(Date.parse(review.reviewed_at))
+    && Object.keys(review.signals).length === reviewFields.length
+    && reviewFields.every(field => {
+      const finding = review.signals[field];
+      if (!finding?.note.trim()) return false;
+      if (finding.status === 'unknown') return finding.value === null;
+      const value = finding.value;
+      const validValue = numericSignals.has(field)
+        ? typeof value === 'number' && Number.isFinite(value) && value >= 0
+        : typeof value === 'boolean';
+      if (!validValue) return false;
+      if (finding.status === 'employee_report') return Boolean(company.employee_report);
+      return ['confirmed', 'contradicted'].includes(finding.status)
+        && /^https?:\/\//i.test(finding.source_urls[0] ?? '');
+    });
+}
+
 /**
  * Build the score from reviewed evidence only.
  *
@@ -25,7 +52,9 @@ function neutralValue(field: string) {
  */
 export function applyCompanyResearch(company: Company): Company {
   const review = byId.get(company.id);
-  if (!review) return company;
+  if (!review || !hasReviewedSignals(review, company)) {
+    return { ...company, verification_status: 'research_pending', research_review: undefined };
+  }
   const updated = { ...company, evidence: { ...company.evidence }, evidence_notes: { ...company.evidence_notes } };
   const supported: Record<string, boolean | number> = {};
   const employeeReported: Record<string, boolean | number> = {};

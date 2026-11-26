@@ -52,10 +52,16 @@
     <loc>https://www.carefolio.io/companies/allstate</loc>
   </url>
   <url>
+    <loc>https://www.carefolio.io/companies/autodesk</loc>
+  </url>
+  <url>
     <loc>https://www.carefolio.io/companies/pwc</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/salesforce</loc>
+  </url>
+  <url>
+    <loc>https://www.carefolio.io/companies/google</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/automattic</loc>
@@ -65,6 +71,9 @@
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/ey</loc>
+  </url>
+  <url>
+    <loc>https://www.carefolio.io/companies/pg</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/airbnb</loc>
@@ -94,10 +103,16 @@
     <loc>https://www.carefolio.io/companies/novartis</loc>
   </url>
   <url>
+    <loc>https://www.carefolio.io/companies/elastic</loc>
+  </url>
+  <url>
     <loc>https://www.carefolio.io/companies/eurofins-ireland</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/jpmorgan</loc>
+  </url>
+  <url>
+    <loc>https://www.carefolio.io/companies/loreal</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/canva</loc>
@@ -112,10 +127,10 @@
     <loc>https://www.carefolio.io/companies/apple</loc>
   </url>
   <url>
-    <loc>https://www.carefolio.io/companies/elastic</loc>
+    <loc>https://www.carefolio.io/companies/patagonia</loc>
   </url>
   <url>
-    <loc>https://www.carefolio.io/companies/patagonia</loc>
+    <loc>https://www.carefolio.io/companies/datadog</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/netflix</loc>
@@ -124,7 +139,7 @@
     <loc>https://www.carefolio.io/companies/diageo</loc>
   </url>
   <url>
-    <loc>https://www.carefolio.io/companies/loreal</loc>
+    <loc>https://www.carefolio.io/companies/figma</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/notion</loc>
@@ -142,31 +157,34 @@
     <loc>https://www.carefolio.io/companies/hsbc</loc>
   </url>
   <url>
+    <loc>https://www.carefolio.io/companies/shopify</loc>
+  </url>
+  <url>
     <loc>https://www.carefolio.io/companies/stripe</loc>
   </url>
   <url>
-    <loc>https://www.carefolio.io/companies/datadog</loc>
-  </url>
-  <url>
-    <loc>https://www.carefolio.io/companies/pg</loc>
+    <loc>https://www.carefolio.io/companies/danone</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/coalition-technologies</loc>
   </url>
   <url>
-    <loc>https://www.carefolio.io/companies/figma</loc>
-  </url>
-  <url>
     <loc>https://www.carefolio.io/companies/roche</loc>
   </url>
   <url>
-    <loc>https://www.carefolio.io/companies/google</loc>
+    <loc>https://www.carefolio.io/companies/everai</loc>
+  </url>
+  <url>
+    <loc>https://www.carefolio.io/companies/lululemon</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/payroc-ireland</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/retail-inmotion-ireland</loc>
+  </url>
+  <url>
+    <loc>https://www.carefolio.io/companies/squarespace</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/wise</loc>

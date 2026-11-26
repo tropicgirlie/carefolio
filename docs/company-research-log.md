@@ -651,3 +651,209 @@ This correction removes country-law baselines from provisional employer results.
 - Eurofins Ireland remains 23/100, with 2 public-source points and 21 clearly labelled employee-reported points pending policy verification; no statutory baseline is included.
 
 The 16-signal weights and Care Score v1.1.0 formula are unchanged. The correction changes which researched inputs are eligible to enter the formula, not the arithmetic itself.
+
+## Scheduled batch — 17 November 2026
+
+Repeated research for six unpublished companies after the 30-day wait. Changes are LOCAL ONLY, pending publication. No commit, push, deployment or RemoteShe changes performed. The formula is unchanged, and unknown benefits remain unresolved rather than being treated as absence. Revisit unresolved claims on or after 17 December 2026 unless new evidence arrives.
+
+### XAAS GmbH & Co. KG (Germany) — 6/100 provisional; childcare subsidy reconfirmed
+
+- https://xaas-it.com/karriere/
+- https://xaas-it.com/
+
+The current Hamburg employer page reconfirms a childcare subsidy for young children, supporting the existing childcare input. Workshops, seminars, certifications and individual development roadmaps do not define an annual employee-controlled learning allowance or tuition-reimbursement entitlement. No score input changed.
+
+### yfood Labs GmbH (Germany) — 0/100; personal budget remains unresolved under the strict formula
+
+- https://yfood.com/en-eu/pages/career
+
+The current Munich careers page reconfirms a personal development budget usable for external training, workshops and courses. It still does not state an amount, annual renewal or tuition-reimbursement entitlement, so the strict learning-budget signal remains unresolved. Fitness membership support, health initiatives and HR check-ins do not establish therapy coverage or a mental-health allowance. No score input changed.
+
+### HybridOffice21 GmbH / Yoffix (Germany) — 0/100; entity confirmed, no benefit schedule
+
+- https://yoffix.com/impressum
+- https://join.com/companies/yoffix
+
+The current company imprint confirms HybridOffice21 GmbH as the Berlin entity operating Yoffix. No country- and entity-scoped employee care benefit schedule was found, and the employer profile does not establish qualifying entitlements. No score input changed.
+
+### A.Team — 0/100; contractors kept separate from direct employees
+
+- https://www.a.team/
+- https://www.a.team/join
+- https://www.a.team/legal/terms-of-service
+
+Current company pages focus on the independent builder network, and the platform terms explicitly state that the relationship is not employment. Sponsored credentials for network builders cannot establish a benefit for A.Team's direct employees. No current direct-employee policy with qualifying care benefits was found. No score input changed.
+
+### AutoHDR — 0/100; no employee benefit policy
+
+- https://www.autohdr.com/
+- https://knowledge.autohdr.com/faqs
+
+Current official pages confirm the product and invite prospective applicants to contact the company, but publish no employee benefit terms. Affiliate discounts, creator bounties and customer team-account features are not employee benefits. No score input changed.
+
+### Bulldog Digital Media (United Kingdom) — 0/100; no qualifying care policy
+
+- https://bulldogdigitalmedia.com/about/
+
+The current UK employer site continues to identify the agency but does not publish employer-funded family leave, health coverage, an annual learning allowance or another qualifying Care Score policy. Generic work-life balance and educational content are not scored benefits. No score input changed.
+
+## Scheduled batch — 18 November 2026
+
+Repeated research for six unpublished companies after the 30-day wait. Changes are LOCAL ONLY, pending publication. No commit, push, deployment or RemoteShe changes performed. The Care Score v1.1.0 formula is unchanged. Three companies now have source-supported non-zero scores; unknown benefits remain unresolved rather than being treated as absence. Revisit unresolved claims on or after 18 December 2026 unless new evidence arrives.
+
+### Meta (United States) — 0/100; US terms still unresolved
+
+- https://www.metacareers.com/benefits/
+- https://about.fb.com/wp-content/uploads/2021/11/Metas-Progress-on-Civil-Rights-Audit-Commitments.pdf
+
+The employer benefits page continues to describe medical, mental-health and wellbeing benefits that vary by location, without exposing a sufficiently scoped current US benefit schedule in the reviewed material. The historical leadership disclosure uses director-and-above rather than the formula's VP-and-above definition. No score input changed.
+
+### Shopify (Canada) — 11/100, newly publishable locally
+
+- https://www.shopify.com/careers/_6f89cfb5-aa5c-4fb6-8231-5dcaa2309e16
+
+A current Canada employee role explicitly confirms globally available fertility benefits and mental-health support for employees and dependants, including confidential counselling and coaching sessions. These support broader fertility support (6 points) and the mental-health signal (5 points). Paid parental leave is offered but its Canadian paid duration is not stated. Health and welfare coverage remains conditional by country in the published wording, so no health-insurance point is inferred.
+
+### McKinsey & Company (United States) — 0/100; regional eligibility unresolved
+
+- https://www.mckinsey.com/us/careers/careers-in-the-united-states
+- https://www.mckinsey.com/careers/life-at-mckinsey/benefits
+- https://www.mckinsey.com/~/media/mckinsey/about%20us/social%20responsibility/sustainable%20inclusive%20growth%20report/sustainable-and-inclusive-growth-report-2024.pdf
+
+Current employer material lists healthcare, parental leave, fertility and adoption assistance, backup care and tuition reimbursement, but explicitly says programs vary by role, region and office. The US page links to the global schedule without resolving which terms apply to US colleagues. The global pay-equity analysis is not a published audited gender-pay-gap report under the formula. No score input changed.
+
+### Danone (France) — 10/100, newly publishable locally
+
+- https://careers.danone.com/fr/en/about-us/life-at-danone.html
+- https://careers.danone.com/en-global/jobs/cdi-global-rgm-transformation-capability-lead-m-f-28358-en-us.html
+
+Current France employer pages and a current Paris employee role confirm 14 additional covered maternity days, 14 additional covered paternity days and a France health-care plan. Only the two employer-funded weeks above the legal baseline are stored; statutory leave is not added. The result is maternity 3 points, paternity 2 points and health insurance 5 points.
+
+### IKEA / Ingka (Sweden) — 0/100; entity and country terms unresolved
+
+- https://www.ikea.com/se/sv/this-is-ikea/work-with-us/
+- https://www.ikea.com/dk/da/files/pdf/c7/70/c7703fa5/ingkagroup_annualsummaryandsustainabilityreport_fy25.pdf
+
+The current Ingka report describes core parental-leave and insurance benefits across countries but does not publish Sweden-specific durations or coverage terms. The record still needs a stable Swedish employer-entity scope because IKEA-branded employment spans Ingka and Inter IKEA entities. Country-specific benefits from Poland, Australia and other markets were excluded. No score input changed.
+
+### lululemon (Canada) — 5/100, newly publishable locally
+
+- https://corporate.lululemon.com/careers
+- https://corporate.lululemon.com/~/media/Files/L/Lululemon/investors/annual-reports/lululemon-2025-annual-report.pdf
+
+Current careers and annual reporting confirm a global Parenthood program providing paid maternity, paternity and adoption leave of up to six months to eligible employees. Paid adoption leave supports the adoption signal (5 points). Because the maximum varies with eligibility and tenure, no exact Canadian maternity or paternity duration is entered. Extended health-plan and EAP wording remains insufficiently specific for additional signals.
+
+## Scheduled batch — 19 November 2026
+
+Repeated research for six unpublished companies after the 30-day wait. Changes are LOCAL ONLY, pending publication. No commit, push, deployment or RemoteShe changes performed. The formula is unchanged. One company now meets the evidence and identity review gate for publication; unknown benefits remain unresolved rather than being presented as absent. Revisit unresolved claims on or after 19 December 2026 unless new evidence arrives.
+
+### Caul Group Residential (United States) — 0/100; agent partnership terms excluded
+
+- https://caulgroup.com/careers/
+- https://caulgroup.com/about-us/
+
+Current company-owned pages reconfirm a North Carolina residential real-estate team brokered by eXp Realty. Training, workshops, technology and business support are offered to affiliated agents, but the pages do not establish employee status or a qualifying employee care benefit. No score input changed.
+
+### Credit Wellness, LLC (United States) — 0/100; identity and policy unresolved
+
+- https://creditwellness.com
+
+The imported company site remained unavailable and no current primary employer benefit policy could be retrieved. Similarly named businesses and third-party contractor advertisements were excluded. No score input changed.
+
+### Dry Ground AI (United States) — 0/100; no employee benefit schedule
+
+- https://dryground.ai/
+
+The company-owned AI consulting site does not publish an employee benefit policy or current role with qualifying care terms. No score input changed.
+
+### EverAI (France roles; EverAI Limited, Malta) — 5/100, newly publishable locally
+
+- https://www.everai.ai/
+- https://jobs.ashbyhq.com/everai/c4286e43-13f4-49f2-a413-d341ec01815d/
+
+The company-owned site identifies EverAI Limited, registration C107181 in Malta, and links to the same Ashby employer board. A current full-time France role reconfirms unlimited one-to-one sessions with psychologists and lifestyle experts through OpenUp for the worker and up to three family members. This supports the mental-health signal (5 points). The role prefers B2B engagement, which is retained in the provenance. Dedicated learning funds lack an annual renewal term, and the $100 monthly insurance allowance does not establish comprehensive medical coverage.
+
+### IAPWE (United States) — 0/100; freelance work and membership resources excluded
+
+- https://iapwe.org/about
+- https://iapwe.org/gspwa-apply/
+- https://iapwe.org/freelancers/
+
+Current organization pages describe per-article writing and editing work, member resources and a freelance job board. They do not establish regular employee status or a company-funded care benefit policy. Membership tools and third-party job listings were excluded. No score input changed.
+
+### Mitre Media (United States/Canada scope unresolved) — 0/100
+
+- https://mitremedia.com/
+- https://mitremedia.com/pdfs/media-kit.pdf
+
+Current company-owned material confirms the financial-media business but does not publish employee care benefits. The official contact footprint remains Dallas-based while the imported record is Canadian, so country scope is unresolved. The unrelated MITRE research organization was excluded. No score input changed.
+
+## Scheduled batch — 21 November 2026
+
+Repeated research for one unpublished company and five published companies after the 30-day wait. Changes are LOCAL ONLY, pending publication. No commit, push, deployment or RemoteShe changes performed. The Care Score v1.1.0 formula is unchanged. Two published scores changed on new employer evidence; unknown benefits remain unresolved rather than being presented as absent. Revisit unresolved claims on or after 21 December 2026 unless new evidence arrives.
+
+### Parkosecure GmbH (imported Germany record; employer is Swiss) — 0/100 and unpublished
+
+- https://join.com/companies/parkosecurech
+- https://join.com/companies/parkosecurech/16831030-finanzen-und-hr-60-80
+
+Current employer material identifies Parkosecure GmbH as a Regensdorf, Switzerland business and advertises Swiss roles. It lists flexible working, home office, five weeks of holiday and one workation week, but no qualifying Care Score policy. The imported German identity and its old 14/4-week leave and medical-plan values remain unsupported, so the company stays research-pending and unpublished.
+
+### Elastic (Netherlands) — 23/100, increased from 17
+
+- https://jobs.elastic.co/jobs/sales/the-netherlands/sales-specialist-security/8303381
+- https://www.elastic.co/jp/pdf/elastic-sustainability-report-2023.pdf
+
+A current Netherlands vacancy reconfirms a minimum of 16 weeks of parental leave and publishes a euro-denominated on-target earnings range for the role. The historical employer report establishes that the gender-neutral global minimum is paid. The existing leave points remain valid and the public Netherlands salary band adds six pay-transparency points. Other benefits described as available only in many locations remain unresolved for the Netherlands.
+
+### L'Oréal (France) — 22/100, increased from 15
+
+- https://careers.loreal.com/en/benefits-wellbeing
+- https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/3-commitments/2026/for-the-people/promoting-diversity-and-inclusion/lorealdiversityequityinclusionreport2025accessible.pdf
+
+Current employer reporting reconfirms at least 14 fully paid primary-parent weeks and states that France extends fully paid secondary-parent leave to eight weeks. It also confirms at least three paid caregiver days per year for eligible employees. This adds two secondary-parent-leave points and five caregiver-leave points. The welcome-back interview following parental leave is not treated as a professional returnship, and country-variable childcare is not inferred for France.
+
+### Medtronic (Galway, Ireland) — 12/100; current policy reconfirmed
+
+- https://www.medtronic.com/en-ie/our-company/careers/culture.html
+- https://www.medtronic.com/en-ie/contact-us.html
+- https://news.medtronic.com/benefits-are-built-for-every-chapter-newsroom
+
+The current Ireland-localised Europe careers page reconfirms up to six weeks of Family Care Leave at 100% base pay, while the employer location page identifies the Galway office. It does not publish a separate Ireland parental duration, health-insurance schedule or funded mental-health treatment. The existing global family-care component and caregiver points remain unchanged.
+
+### Roche (Switzerland) — 7/100; childcare reconfirmed
+
+- https://careers.roche.com/global/en/rotkreuz
+- https://careers.roche.com/global/en/switzerland
+
+Current Swiss and Rotkreuz careers pages reconfirm onsite childcare, maternity and partnership leave, and support when caring for close relatives. Only childcare remains scored: current paid leave durations and paid caregiver-leave terms are not published. A 2022 vacancy stated 18 and 10 weeks, but it is not used to certify the current policy without newer duration evidence.
+
+### Google (United States) — 5/100; no additional scoped policy found
+
+- https://www.google.com/about/careers/applications/benefits/
+- https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm
+
+The current public benefits route still did not expose a country-scoped schedule with paid leave, fertility, childcare, caregiver or mental-health treatment terms. Search results for current jobs linked back to the same generic benefits route. The 2026 issuer proxy remains sufficient only for employee medical, dental and vision plans, so the score stays unchanged.
+
+## Scheduled batch — 26 November 2026
+
+Reviewed six unpublished employers. Results are local and pending publication. Revisit unresolved claims on or after 26 December 2026 unless new evidence arrives.
+
+- **Autodesk (USA).** The current US policy pays the first two weeks of family caregiver leave at 100% for eligible US employees and interns scheduled at least 20 hours per week, with documentation of a qualifying family member's serious condition. The six paid bonding weeks and typical six paid birth-recovery weeks are supported separately. The employer also documents eligible adoption reimbursement, fertility support, menopause support and comprehensive US health insurance. Confirmed these inputs for the index. Recheck the announced 2027 increase to 12 weeks of paid parental leave and six weeks of paid family leave after it takes effect. IVF under a health plan and eligibility for a formal professional returnship remain unresolved. [US leave policy](https://benefits.autodesk.com/time-away/leaves-of-absence-other-time-off) · [Family support](https://benefits.autodesk.com/everyday-living/family-support) · [Enrollment eligibility](https://benefits.autodesk.com/enrolling/eligibility) · [2027 changes](https://benefits.autodesk.com/enrolling/whats-new-for-2027)
+- **Squarespace (USA).** Verified comprehensive medical, dental and vision coverage with links to mainland and Hawaii plans. The company lists a family-leave maximum of 20 weeks or local equivalent. Parent-specific durations, financial adoption terms and funded mental-health treatment remain unresolved. [Employer careers](https://www.squarespace.com/about/careers) · [Employer benefits overview](https://www.squarespace.com/careers/marketing)
+- **Webflow (USA).** Reconfirmed the employer's parental leave schedule, health coverage, menopause care and mental-health sessions. The FAQ describes learning stipends and family planning. Annual stipend terms and financial adoption and fertility eligibility still need confirmation. [Employer FAQ](https://webflow.com/company/careers/faq)
+- **Intercom / Fin (Ireland).** Employer recruiting material identifies Dublin and describes health and family benefits. Ireland-specific employer-paid leave durations, childcare support and learning budget remain unresolved. [Fin careers](https://fin.ai/careers)
+- **Zoom (USA).** The US salaried schedule reconfirms medical plans, professional development book reimbursement and eligibility for paid parental leave after six months. The employer family benefits page describes financial support for fertility and adoption. US paid leave durations and funded therapy terms remain unresolved. [US salaried benefits](https://www.careers.zoom.us/united-states-salary) · [Family benefits](https://www.careers.zoom.us/benefits)
+- **Typeform (Spain).** Current careers material provides general benefits information, and the 2022 report is historical. Current employer-funded paid leave, health insurance and learning budget terms for Spain remain unresolved. [Employer careers](https://www.typeform.com/careers) · [Historical report](https://public-assets.typeform.com/public/terms-and-conditions/2022-einf-en.pdf)
+
+## Low-score spot check — 26 November 2026
+
+- **Datadog (USA), 10 to 16/100 locally.** A current US job posting gives a salary band across three city offices, adding six pay-transparency points. The benefits page describes fully paid parental leave after three months of service. The number of paid weeks and which US offices qualify for specific family-forming services remain unresolved. [US job posting](https://careers.datadoghq.com/detail/8238495/) · [Benefits](https://careers.datadoghq.com/benefits/)
+- **Google (USA), 5/100.** An employer announcement from 2022 gives minimum durations for parental and caregiver leave. Current US paid terms and eligibility still need confirmation. [2022 announcement](https://blog.google/company-news/outreach-and-initiatives/diversity/international-womens-day-2022/)
+- **Stripe (USA), 11/100.** Current US recruiting material supports the existing public pay-band and health coverage signals. The reviewed posting provides no paid parental duration or qualifying fertility, adoption or mental-health policy details. [US job posting](https://stripe.com/careers/listing/people-partner-technology/7466921)
+
+## Follow-up on low scores — 26 November 2026
+
+- **Google (USA), 5 to 33/100 locally.** A current vacancy publishes US pay and describes 18 weeks of baby bonding and 28–30 weeks of combined disability and bonding leave for eligible US employees. The lower, corroborated paid figures of 24 weeks for birth parents and 18 weeks for non-birth parents are used. Google also describes US access to licensed counselors and clinical psychologists. Current US caregiver leave, childcare and fertility terms remain unresolved. [US vacancy](https://www.google.com/about/careers/applications/jobs/results/95814173018989254-engineering-analyst-trust-and-safety-payments) · [Leave announcement](https://blog.google/company-news/outreach-and-initiatives/diversity/international-womens-day-2022/) · [Employer-supplied paid leave details](https://www.hrdive.com/news/google-expands-pto-sets-minimum-20-days-vacation/618108/) · [Mental-health benefits](https://blog.google/innovation-and-ai/technology/health/google-mental-health-awareness-month-2024/)
+- **P&G (USA), 10 to 31/100 locally.** The US employee policy supports 16 weeks for birth mothers and eight weeks for other eligible parents. Current US vacancies publish pay bands. Specific US childcare subsidy and paid caregiver eligibility remain unresolved. [US employee policy](https://us.pg.com/policies-and-practices/employee-policies/) · [US vacancy](https://www.pgcareers.com/us/en/job/R000160395/Associate-Researcher-Surface-Care)
+- **Figma (USA), 9 to 15/100 locally.** A current US role publishes its annual base salary range. The employer page describes parental leave and fertility and mental-health support. Specific paid leave weeks, covered treatments and eligibility remain unresolved. [US vacancy](https://job-boards.greenhouse.io/figma/jobs/6224661004) · [Employer benefits](https://www.figma.com/careers/)

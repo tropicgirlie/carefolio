@@ -31,7 +31,7 @@ assert.equal(publicationStatus({ verification_status: 'verified', carefolio_scor
 assert.equal(publicationStatus({ verification_status: 'verified', health_insurance: true, research_review: { evidence_backed_points: 0 } }), 'research_pending');
 assert.equal(publicationStatus({ verification_status: 'verified', health_insurance: true, research_review: { evidence_backed_points: 5 } }), 'published');
 assert.equal(publicationStatus({ verification_status: 'auto', learning_budget: true }), 'research_pending');
-assert.equal(publicationStatus({ verification_status: 'verified', learning_budget: true }), 'published');
+assert.equal(publicationStatus({ verification_status: 'verified', learning_budget: true }), 'research_pending');
 const queue = JSON.parse(await readFile(resolve(root, 'docs/company-research-queue.json'), 'utf8'));
 assert.deepEqual(queue.companies, pendingResearchCompanies);
 const publishedIds = new Set(feed.companies.map(c => c.id));

@@ -61,10 +61,10 @@ export const indexRecords: IndexRecord[] = COMPANIES
     scope: `${company.employee_report ? `${company.employee_report.scope} · ` : ''}${company.remote_policy} · ${company.evidence ? `${Object.keys(company.evidence).length} signal sources linked` : 'signal sources being reconciled'}`,
     status: company.employee_report && (company.research_review?.employee_reported_points ?? 0) > 0
       ? 'Employee reported · pending review'
-      : company.research_review?.evidence_coverage_percent === 100
-        ? 'Employer confirmed'
-        : company.research_review?.unresolved_signals
-          ? 'Research reviewed · provisional'
+      : company.research_review?.unresolved_signals
+        ? 'Research reviewed · provisional'
+        : company.research_review?.evidence_coverage_percent === 100
+          ? 'Employer confirmed'
           : company.evidence ? 'Evidence reviewed' : 'Indexed',
     lastReviewed: company.last_reviewed ?? '24 August 2026',
     inputs: company,

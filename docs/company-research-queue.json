@@ -9,14 +9,6 @@
       "reason": "No scored benefit evidence yet"
     },
     {
-      "id": "shopify",
-      "name": "Shopify",
-      "country": "Canada",
-      "website": "https://www.shopify.com/careers",
-      "status": "research_pending",
-      "reason": "No scored benefit evidence yet"
-    },
-    {
       "id": "mckinsey",
       "name": "McKinsey & Company",
       "country": "USA",
@@ -25,26 +17,10 @@
       "reason": "No scored benefit evidence yet"
     },
     {
-      "id": "danone",
-      "name": "Danone",
-      "country": "France",
-      "website": "https://careers.danone.com",
-      "status": "research_pending",
-      "reason": "No scored benefit evidence yet"
-    },
-    {
       "id": "ikea",
       "name": "IKEA",
       "country": "Sweden",
       "website": "https://www.ikea.com/global/en/this-is-ikea/working-at-ikea",
-      "status": "research_pending",
-      "reason": "No scored benefit evidence yet"
-    },
-    {
-      "id": "lululemon",
-      "name": "Lululemon",
-      "country": "Canada",
-      "website": "https://careers.lululemon.com",
       "status": "research_pending",
       "reason": "No scored benefit evidence yet"
     },
@@ -79,22 +55,6 @@
       "website": "https://www.typeform.com/careers",
       "status": "research_pending",
       "reason": "No scored benefit evidence yet"
-    },
-    {
-      "id": "squarespace",
-      "name": "Squarespace",
-      "country": "USA",
-      "website": "https://www.squarespace.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "autodesk",
-      "name": "Autodesk",
-      "country": "USA",
-      "website": "https://www.autodesk.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
     },
     {
       "id": "experian",
@@ -591,14 +551,6 @@
       "website": "https://dryground.ai",
       "status": "research_pending",
       "reason": "No scored benefit evidence yet"
-    },
-    {
-      "id": "everai",
-      "name": "EverAI",
-      "country": "France",
-      "website": "https://ever.ai",
-      "status": "research_pending",
-      "reason": "Research review pending"
     },
     {
       "id": "iapwe",

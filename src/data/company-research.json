@@ -498,7 +498,7 @@
   },
   {
     "id": "medtronic-galway",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-21",
     "searched": true,
     "summary": "Global family-care policy supports up to6 paid bonding weeks for eligible parents and caregiver leave. Ireland employee engineering scholarship is documented; funding terms still needed. US24/12 leave and US adoption/fertility benefits excluded.",
     "sources": [
@@ -682,9 +682,9 @@
   },
   {
     "id": "google",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
-    "summary": "Public benefits page did not expose benefit details. Current74 cannot be independently recertified; US health insurance is supported by the 2026 issuer proxy. Current leave durations and33% VP+ require accessible policy/report evidence.",
+    "summary": "Current US recruiting material and employer disclosures establish paid parental leave, published salary bands, medical insurance and clinical mental-health support. Current US caregiver leave, childcare and fertility terms remain unresolved.",
     "sources": [
       {
         "url": "https://www.google.com/about/careers/applications/benefits/",
@@ -700,6 +700,21 @@
         "url": "https://about.google/intl/en-GB_IL/commitments/reports/",
         "title": "about.google employer source",
         "scope": "USA"
+      },
+      {
+        "url": "https://www.google.com/about/careers/applications/jobs/results/95814173018989254-engineering-analyst-trust-and-safety-payments",
+        "title": "Google Careers: Engineering Analyst, Trust and Safety",
+        "scope": "Eligible US employees and published salary range"
+      },
+      {
+        "url": "https://blog.google/company-news/outreach-and-initiatives/diversity/international-womens-day-2022/",
+        "title": "Google parental and caregiver leave announcement",
+        "scope": "Employer-announced leave minimums"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/technology/health/google-mental-health-awareness-month-2024/",
+        "title": "Google employee mental-health benefits",
+        "scope": "US on-site clinical support"
       }
     ],
     "signals": {
@@ -728,16 +743,25 @@
         "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
       },
       "maternity_leave_weeks": {
-        "status": "unknown",
-        "value": null,
-        "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "status": "confirmed",
+        "value": 24,
+        "source_urls": [
+          "https://www.google.com/about/careers/applications/jobs/results/95814173018989254-engineering-analyst-trust-and-safety-payments",
+          "https://blog.google/company-news/outreach-and-initiatives/diversity/international-womens-day-2022/",
+          "https://www.hrdive.com/news/google-expands-pto-sets-minimum-20-days-vacation/618108/"
+        ],
+        "note": "Google's announced 24-week birth-parent minimum was reported as paid based on employer-supplied policy terms. The 2026 US posting lists 28–30 weeks including disability and bonding. Pay terms for the full combined period remain unresolved.",
+        "value_basis": "minimum"
       },
       "paternity_leave_weeks": {
-        "status": "unknown",
-        "value": null,
-        "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "status": "confirmed",
+        "value": 18,
+        "source_urls": [
+          "https://www.google.com/about/careers/applications/jobs/results/95814173018989254-engineering-analyst-trust-and-safety-payments",
+          "https://blog.google/company-news/outreach-and-initiatives/diversity/international-womens-day-2022/",
+          "https://www.hrdive.com/news/google-expands-pto-sets-minimum-20-days-vacation/618108/"
+        ],
+        "note": "The current posting confirms 18 weeks of bonding leave for eligible US employees. Google announced the 18-week all-parent minimum and confirmed to HR Dive that the leave is paid."
       },
       "childcare_support": {
         "status": "unknown",
@@ -748,8 +772,10 @@
       "caregiver_leave": {
         "status": "unknown",
         "value": null,
-        "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "source_urls": [
+          "https://blog.google/company-news/outreach-and-initiatives/diversity/international-womens-day-2022/"
+        ],
+        "note": "Google announced eight weeks of caregiver leave in 2022. Current US paid terms and eligibility remain unresolved."
       },
       "adoption_support": {
         "status": "unknown",
@@ -776,10 +802,12 @@
         "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
       },
       "pay_transparency": {
-        "status": "unknown",
-        "value": null,
-        "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "status": "confirmed",
+        "value": true,
+        "source_urls": [
+          "https://www.google.com/about/careers/applications/jobs/results/95814173018989254-engineering-analyst-trust-and-safety-payments"
+        ],
+        "note": "Google publishes a salary range for this US role."
       },
       "health_insurance": {
         "status": "confirmed",
@@ -790,10 +818,13 @@
         "note": "2026 issuer proxy says medical/dental/vision plans are available to all employees; plan eligibility applies."
       },
       "mental_health_budget": {
-        "status": "unknown",
-        "value": null,
-        "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "status": "confirmed",
+        "value": true,
+        "source_urls": [
+          "https://blog.google/innovation-and-ai/technology/health/google-mental-health-awareness-month-2024/",
+          "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+        ],
+        "note": "Google documents US access to on-site licensed counselors and clinical psychologists. Its 2026 proxy reconfirms employee counseling."
       },
       "learning_budget": {
         "status": "unknown",
@@ -965,7 +996,7 @@
   },
   {
     "id": "meta",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-18",
     "searched": true,
     "summary": "Browser review found general medical, dental, vision, mental-health and wellbeing reimbursement benefits, explicitly varying by location. Exact US plan scope remains unresolved. Current57 remains unverified; old leadership disclosure is director+, not VP+.",
     "sources": [
@@ -2008,9 +2039,9 @@
   },
   {
     "id": "datadog",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
-    "summary": "Benefits confirm insurance and10 mental-care appointments, but leave duration is unspecified and family-forming benefits limited to eligible offices. Existing16/12 and reproductive/adoption claims need US plan confirmation.",
+    "summary": "Datadog confirms US health and mental-health benefits and publishes a salary band for a US role. Current paid parental leave duration and the scope of family-forming benefits remain unresolved.",
     "sources": [
       {
         "url": "https://careers.datadoghq.com/benefits/",
@@ -2021,6 +2052,11 @@
         "url": "https://careers.datadoghq.com/detail/8049232/",
         "title": "careers.datadoghq.com employer source",
         "scope": "USA"
+      },
+      {
+        "url": "https://careers.datadoghq.com/detail/8238495/",
+        "title": "Compensation Program Manager",
+        "scope": "Boston, New York and San Francisco salary range"
       }
     ],
     "signals": {
@@ -2097,10 +2133,10 @@
         "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
       },
       "pay_transparency": {
-        "status": "unknown",
-        "value": null,
-        "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "status": "confirmed",
+        "value": true,
+        "source_urls": ["https://careers.datadoghq.com/detail/8238495/"],
+        "note": "The employer advertises a yearly salary range for the same role in Boston, New York and San Francisco."
       },
       "health_insurance": {
         "status": "confirmed",
@@ -2130,9 +2166,9 @@
   },
   {
     "id": "elastic",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-21",
     "searched": true,
-    "summary": "Netherlands benefits remain incompletely scoped. Historical2023 global policy confirms16 paid weeks minimum, but current benefits page omits durations. US/Canada salary disclosure and French index cannot establish Netherlands pay transparency.",
+    "summary": "A current Netherlands vacancy confirms a minimum of 16 weeks of parental leave and publishes the role's euro salary band. Other benefits remain insufficiently scoped to the Netherlands.",
     "sources": [
       {
         "url": "https://www.elastic.co/careers/benefits",
@@ -2153,6 +2189,11 @@
         "url": "https://www.elastic.co/pdf/elastic-fy25-sustainability-report.pdf",
         "title": "www.elastic.co employer source",
         "scope": "Netherlands"
+      },
+      {
+        "url": "https://jobs.elastic.co/jobs/sales/the-netherlands/sales-specialist-security/8303381",
+        "title": "Sales Specialist - Security",
+        "scope": "Current Netherlands employee role; parental leave and public salary band"
       }
     ],
     "signals": {
@@ -2184,18 +2225,20 @@
         "status": "confirmed",
         "value": 16,
         "source_urls": [
-          "https://www.elastic.co/jp/pdf/elastic-sustainability-report-2023.pdf"
+          "https://www.elastic.co/jp/pdf/elastic-sustainability-report-2023.pdf",
+          "https://jobs.elastic.co/jobs/sales/the-netherlands/sales-specialist-security/8303381"
         ],
-        "note": "2023 report global minimum16 paid weeks; current careers references parental benefit without newer duration. Historical policy baseline; reconfirm current plan.",
+        "note": "A current Netherlands employee vacancy reconfirms a minimum of 16 weeks of parental leave; the historical sustainability report specifies that the global minimum is paid.",
         "value_basis": "minimum"
       },
       "paternity_leave_weeks": {
         "status": "confirmed",
         "value": 16,
         "source_urls": [
-          "https://www.elastic.co/jp/pdf/elastic-sustainability-report-2023.pdf"
+          "https://www.elastic.co/jp/pdf/elastic-sustainability-report-2023.pdf",
+          "https://jobs.elastic.co/jobs/sales/the-netherlands/sales-specialist-security/8303381"
         ],
-        "note": "2023 report gender-neutral global minimum16 paid weeks; reconfirm current plan."
+        "note": "A current Netherlands employee vacancy reconfirms the 16-week gender-neutral parental-leave minimum; the historical sustainability report specifies that the global minimum is paid."
       },
       "childcare_support": {
         "status": "unknown",
@@ -2234,12 +2277,12 @@
         "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
       },
       "pay_transparency": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": true,
         "source_urls": [
-          "https://ir.elastic.co/files/doc_financials/2024/q4/9949f03b-09fb-4941-b105-62a304dc1411.pdf"
+          "https://jobs.elastic.co/jobs/sales/the-netherlands/sales-specialist-security/8303381"
         ],
-        "note": "Public US/Canada ranges documented; Netherlands only internal salary-range access, so not established."
+        "note": "A current Netherlands vacancy publishes the typical starting on-target earnings range in euros and explains the objective factors used to set pay."
       },
       "health_insurance": {
         "status": "unknown",
@@ -3414,9 +3457,9 @@
   },
   {
     "id": "shopify",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-18",
     "searched": true,
-    "summary": "Canada current benefits policy could not be established from public careers sources. Generic ecommerce employment advice and US job benefits excluded. Current40 remains unverified; third-party reports of2026 cuts require employer confirmation.",
+    "summary": "Current Canada roles confirm globally available fertility benefits and counselling/coaching support. Paid parental leave is also offered, but no Canada-specific paid duration is published; health-plan wording remains conditional by country.",
     "sources": [
       {
         "url": "https://www.shopify.com/careers",
@@ -3424,9 +3467,9 @@
         "scope": "Canada"
       },
       {
-        "url": "https://www.shopify.com/careers/senior-audio-visual-av-technician_d845e548-d647-4778-8b22-1e1f7527e93b",
-        "title": "www.shopify.com employer source",
-        "scope": "Canada"
+        "url": "https://www.shopify.com/careers/_6f89cfb5-aa5c-4fb6-8231-5dcaa2309e16",
+        "title": "Merchant Support Advisor, Canada",
+        "scope": "Current Canada employee role; global fertility benefit and mental-health support"
       }
     ],
     "signals": {
@@ -3437,10 +3480,12 @@
         "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
       },
       "fertility_support": {
-        "status": "unknown",
-        "value": null,
-        "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "status": "confirmed",
+        "value": true,
+        "source_urls": [
+          "https://www.shopify.com/careers/_6f89cfb5-aa5c-4fb6-8231-5dcaa2309e16"
+        ],
+        "note": "Current Canada role explicitly states that Shopify offers fertility benefits globally; covered services and IVF-specific coverage are not detailed."
       },
       "menopause_support": {
         "status": "unknown",
@@ -3515,10 +3560,12 @@
         "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
       },
       "mental_health_budget": {
-        "status": "unknown",
-        "value": null,
-        "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "status": "confirmed",
+        "value": true,
+        "source_urls": [
+          "https://www.shopify.com/careers/_6f89cfb5-aa5c-4fb6-8231-5dcaa2309e16"
+        ],
+        "note": "Current Canada role confirms mental-health support for employees and dependants, including immediate confidential counselling and coaching sessions."
       },
       "learning_budget": {
         "status": "unknown",
@@ -5201,7 +5248,7 @@
   },
   {
     "id": "mckinsey",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-18",
     "searched": true,
     "summary": "Official US careers links global benefits; coverage varies by role, region and office. Global offerings are leads, not a verified US benefit schedule.",
     "sources": [
@@ -6063,14 +6110,24 @@
   },
   {
     "id": "pg",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
-    "summary": "US benefits page explicitly offers comprehensive healthcare and therapeutic EAP. Local durations and childcare subsidy remain unspecified.",
+    "summary": "P&G's US employee policy establishes a minimum of eight fully paid bonding weeks for all parents and eight additional fully paid recovery weeks for birth mothers. Current US listings publish pay bands. US childcare subsidy and dedicated paid caregiver eligibility remain unresolved.",
     "sources": [
       {
         "url": "https://www.pgcareers.com/us/en/benefits",
         "title": "Employee Benefits",
         "scope": "US careers; some programs vary by country"
+      },
+      {
+        "url": "https://us.pg.com/policies-and-practices/employee-policies/",
+        "title": "P&G US employee policies",
+        "scope": "Share the Care paid parental minimums"
+      },
+      {
+        "url": "https://www.pgcareers.com/us/en/job/R000160395/Associate-Researcher-Surface-Care",
+        "title": "P&G US Associate Researcher vacancy",
+        "scope": "Full-time Ohio role with a published salary band"
       }
     ],
     "signals": {
@@ -6107,20 +6164,22 @@
         "note": "Not established by the reviewed employer sources; unknown is not absence."
       },
       "maternity_leave_weeks": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": 16,
         "source_urls": [
-          "https://www.pgcareers.com/us/en/benefits"
+          "https://us.pg.com/policies-and-practices/employee-policies/"
         ],
-        "note": "Not established by the reviewed employer sources; unknown is not absence."
+        "note": "P&G's US policy states eight fully paid bonding weeks plus eight additional physical recovery weeks for birth mothers.",
+        "value_basis": "minimum"
       },
       "paternity_leave_weeks": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": 8,
         "source_urls": [
-          "https://www.pgcareers.com/us/en/benefits"
+          "https://us.pg.com/policies-and-practices/employee-policies/"
         ],
-        "note": "Not established by the reviewed employer sources; unknown is not absence."
+        "note": "The US employer policy sets a global minimum of eight fully paid weeks for new parents, including biological and adoptive parents and domestic partners.",
+        "value_basis": "minimum"
       },
       "childcare_support": {
         "status": "unknown",
@@ -6171,12 +6230,12 @@
         "note": "Not established by the reviewed employer sources; unknown is not absence."
       },
       "pay_transparency": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": true,
         "source_urls": [
-          "https://www.pgcareers.com/us/en/benefits"
+          "https://www.pgcareers.com/us/en/job/R000160395/Associate-Researcher-Surface-Care"
         ],
-        "note": "Not established by the reviewed employer sources; unknown is not absence."
+        "note": "P&G publishes a starting pay range for this full-time US role."
       },
       "health_insurance": {
         "status": "confirmed",
@@ -6206,9 +6265,9 @@
   },
   {
     "id": "loreal",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-21",
     "searched": true,
-    "summary": "Global employer policy guarantees 14 fully paid primary-parent weeks and six co-parent weeks. France reports 20 primary-parent weeks; the employer-funded pay basis across all 20 remains unresolved.",
+    "summary": "Current employer reporting confirms at least 14 fully paid primary-parent weeks, eight fully paid secondary-parent weeks in France and at least three paid caregiver days annually. France reports 20 primary-parent weeks, but the pay basis across all 20 remains unresolved.",
     "sources": [
       {
         "url": "https://www.loreal.com/en/press-release/commitments/10-years-of-share-and-care-program/",
@@ -6224,6 +6283,11 @@
         "url": "https://careers.loreal.com/portal/850/docs/questions/compensationAndBenefits.pdf",
         "title": "Candidate Benefits Guide",
         "scope": "Global"
+      },
+      {
+        "url": "https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/3-commitments/2026/for-the-people/promoting-diversity-and-inclusion/lorealdiversityequityinclusionreport2025accessible.pdf",
+        "title": "L'Oréal Diversity, Equity & Inclusion Report 2025",
+        "scope": "Global minimums and France-specific secondary-parent leave"
       }
     ],
     "signals": {
@@ -6280,13 +6344,11 @@
       },
       "paternity_leave_weeks": {
         "status": "confirmed",
-        "value": 6,
+        "value": 8,
         "source_urls": [
-          "https://www.loreal.com/en/press-release/commitments/10-years-of-share-and-care-program/",
-          "https://www.loreal-finance.com/system/files/2026-03/LOREAL_DEU_2025_EN.pdf",
-          "https://careers.loreal.com/portal/850/docs/questions/compensationAndBenefits.pdf"
+          "https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/3-commitments/2026/for-the-people/promoting-diversity-and-inclusion/lorealdiversityequityinclusionreport2025accessible.pdf"
         ],
-        "note": "Employer source supports this benefit; eligibility and limits follow source.",
+        "note": "The 2025 employer DEI report confirms that France extends the fully paid secondary-parent leave minimum to eight weeks; contract eligibility conditions apply.",
         "value_basis": "minimum"
       },
       "childcare_support": {
@@ -6300,14 +6362,12 @@
         "note": "Not established by the reviewed employer sources; unknown is not absence."
       },
       "caregiver_leave": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": true,
         "source_urls": [
-          "https://www.loreal.com/en/press-release/commitments/10-years-of-share-and-care-program/",
-          "https://www.loreal-finance.com/system/files/2026-03/LOREAL_DEU_2025_EN.pdf",
-          "https://careers.loreal.com/portal/850/docs/questions/compensationAndBenefits.pdf"
+          "https://www.loreal.com/-/media/project/loreal/brand-sites/corp/master/lcorp/3-commitments/2026/for-the-people/promoting-diversity-and-inclusion/lorealdiversityequityinclusionreport2025accessible.pdf"
         ],
-        "note": "Not established by the reviewed employer sources; unknown is not absence."
+        "note": "The 2025 employer DEI report confirms paid caregiver leave of at least three days per year for eligible employees."
       },
       "adoption_support": {
         "status": "unknown",
@@ -6393,9 +6453,9 @@
   },
   {
     "id": "danone",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-18",
     "searched": true,
-    "summary": "France current employer pages support 14 employer-paid additional days on maternity/paternity. Statutory weeks are not independently added; total paid duration unresolved.",
+    "summary": "Current France employer pages and a current Paris role confirm 14 additional covered days for maternity and paternity leave plus a France health-care plan. Only the two employer-funded weeks above the legal baseline are scored.",
     "sources": [
       {
         "url": "https://www.danone.com/fr/fr/engagements/collaborateurs-et-communautes/diversite-equite-et-inclusion.html",
@@ -6406,6 +6466,11 @@
         "url": "https://careers.danone.com/fr/fr/about-us/la-vie-chez-nous.html",
         "title": "Life at Danone France",
         "scope": "France"
+      },
+      {
+        "url": "https://careers.danone.com/en-global/jobs/cdi-global-rgm-transformation-capability-lead-m-f-28358-en-us.html",
+        "title": "Current France employee role",
+        "scope": "Paris, France; parenting policy and health-care plan"
       }
     ],
     "signals": {
@@ -6446,22 +6511,22 @@
         "note": "Not established by the reviewed employer sources; unknown is not absence."
       },
       "maternity_leave_weeks": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": 2,
         "source_urls": [
-          "https://www.danone.com/fr/fr/engagements/collaborateurs-et-communautes/diversite-equite-et-inclusion.html",
-          "https://careers.danone.com/fr/fr/about-us/la-vie-chez-nous.html"
+          "https://careers.danone.com/fr/fr/about-us/la-vie-chez-nous.html",
+          "https://careers.danone.com/en-global/jobs/cdi-global-rgm-transformation-capability-lead-m-f-28358-en-us.html"
         ],
-        "note": "14 additional days at100% stated; total18-week field not confirmed without complete employer policy."
+        "note": "France employer policy confirms 14 additional covered maternity days. Stored as two employer-funded weeks above the legal baseline; statutory leave is not added."
       },
       "paternity_leave_weeks": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": 2,
         "source_urls": [
-          "https://www.danone.com/fr/fr/engagements/collaborateurs-et-communautes/diversite-equite-et-inclusion.html",
-          "https://careers.danone.com/fr/fr/about-us/la-vie-chez-nous.html"
+          "https://careers.danone.com/fr/fr/about-us/la-vie-chez-nous.html",
+          "https://careers.danone.com/en-global/jobs/cdi-global-rgm-transformation-capability-lead-m-f-28358-en-us.html"
         ],
-        "note": "14 additional paid days; no total independently inferred."
+        "note": "France employer policy confirms 14 additional covered paternity days. Stored as two employer-funded weeks above the legal baseline; statutory leave is not added."
       },
       "childcare_support": {
         "status": "unknown",
@@ -6527,13 +6592,12 @@
         "note": "Not established by the reviewed employer sources; unknown is not absence."
       },
       "health_insurance": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": true,
         "source_urls": [
-          "https://www.danone.com/fr/fr/engagements/collaborateurs-et-communautes/diversite-equite-et-inclusion.html",
-          "https://careers.danone.com/fr/fr/about-us/la-vie-chez-nous.html"
+          "https://careers.danone.com/en-global/jobs/cdi-global-rgm-transformation-capability-lead-m-f-28358-en-us.html"
         ],
-        "note": "Not established by the reviewed employer sources; unknown is not absence."
+        "note": "Current France employee role explicitly includes a health-care plan among France benefits. Plan limits and eligibility follow the employer policy."
       },
       "mental_health_budget": {
         "status": "unknown",
@@ -6557,7 +6621,7 @@
   },
   {
     "id": "ikea",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-18",
     "searched": true,
     "summary": "Swedish record requires legal entity distinction (Ingka retail versus Inter IKEA). Swedish careers and Ingka 2025 rewards describe benefits but do not establish existing 16/16 weeks or 50% VP+.",
     "sources": [
@@ -6721,14 +6785,19 @@
   },
   {
     "id": "lululemon",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-18",
     "searched": true,
-    "summary": "Global careers confirms up to six months paid parenthood leave, conditional on location/employment. Exact Canadian weeks and tenure tiers unresolved; do not assume 26 universal.",
+    "summary": "Current global careers and 2025 annual reporting confirm paid maternity, paternity and adoption leave of up to six months for eligible employees. Exact Canadian tenure tier remains unresolved, so only the adoption-support signal is scored.",
     "sources": [
       {
         "url": "https://corporate.lululemon.com/careers",
         "title": "Careers benefits",
         "scope": "Global; location/employment eligibility caveat"
+      },
+      {
+        "url": "https://corporate.lululemon.com/~/media/Files/L/Lululemon/investors/annual-reports/lululemon-2025-annual-report.pdf",
+        "title": "2025 annual report",
+        "scope": "Global eligible employees; Canadian issuer"
       }
     ],
     "signals": {
@@ -6797,12 +6866,13 @@
         "note": "Not established by the reviewed employer sources; unknown is not absence."
       },
       "adoption_support": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": true,
         "source_urls": [
-          "https://corporate.lululemon.com/careers"
+          "https://corporate.lululemon.com/careers",
+          "https://corporate.lululemon.com/~/media/Files/L/Lululemon/investors/annual-reports/lululemon-2025-annual-report.pdf"
         ],
-        "note": "Not established by the reviewed employer sources; unknown is not absence."
+        "note": "The global Parenthood program explicitly provides paid adoption leave to eligible employees; exact duration varies with eligibility and tenure."
       },
       "return_to_work_program": {
         "status": "unknown",
@@ -7193,7 +7263,7 @@
   },
   {
     "id": "roche",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-21",
     "searched": true,
     "summary": "Swiss Rotkreuz employer page establishes onsite childcare; leave and care support are named but durations/payment and insurance details unresolved.",
     "sources": [
@@ -7523,14 +7593,19 @@
   },
   {
     "id": "figma",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
-    "summary": "Careers confirms medical cover and L&D stipend. Fertility and mental-health benefits advertised without treatment/budget detail; durations unavailable.",
+    "summary": "Figma publishes a base pay range for a full-time US role. Health coverage and the learning stipend remain supported. Paid parental duration, fertility coverage and mental-health treatment terms remain unresolved.",
     "sources": [
       {
         "url": "https://www.figma.com/careers/",
         "title": "Careers",
         "scope": "Global US/Canada hiring and offices"
+      },
+      {
+        "url": "https://job-boards.greenhouse.io/figma/jobs/6224661004",
+        "title": "Figma US vacancy on employer recruiting board",
+        "scope": "Full-time role in New York or on the US East Coast"
       }
     ],
     "signals": {
@@ -7631,12 +7706,12 @@
         "note": "Not established by the reviewed employer sources; unknown is not absence."
       },
       "pay_transparency": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": true,
         "source_urls": [
-          "https://www.figma.com/careers/"
+          "https://job-boards.greenhouse.io/figma/jobs/6224661004"
         ],
-        "note": "Not established by the reviewed employer sources; unknown is not absence."
+        "note": "Employer recruiting page publishes an annual USD base salary range for the full-time US role."
       },
       "health_insurance": {
         "status": "confirmed",
@@ -8116,7 +8191,7 @@
   },
   {
     "id": "webflow",
-    "reviewed_at": "2026-10-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
     "summary": "Current employer careers and FAQ reconfirm 18 paid weeks minimum for birthing parents, 12 for all parents, menopause care, health coverage and mental-health sessions; the FAQ now explicitly confirms learning stipends. Financial adoption and broader fertility details remain unresolved.",
     "sources": [
@@ -8265,7 +8340,7 @@
   },
   {
     "id": "intercom",
-    "reviewed_at": "2026-10-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
     "summary": "Current Fin (formerly Intercom) careers page still lists Dublin and global health, counselling, up to 26 fully paid birthing weeks and 6–8 non-birthing weeks. It does not assign exact leave durations or the existing childcare and learning claims to Ireland, so those inputs remain unresolved.",
     "sources": [
@@ -8408,7 +8483,7 @@
   },
   {
     "id": "zoom",
-    "reviewed_at": "2026-10-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
     "summary": "Current Zoom benefits pages reconfirm US medical cover and book reimbursement. The global family section now explicitly states financial assistance for fertility and adoption, supporting those two inputs; exact US paid-leave durations remain unpublished.",
     "sources": [
@@ -8556,7 +8631,7 @@
   },
   {
     "id": "typeform",
-    "reviewed_at": "2026-10-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
     "summary": "Current careers page remains generic. The official 2022 non-financial report documents a historical global policy of up to 12 fully paid weeks for primary and secondary caregivers and mental-health resources, but no current policy terms were found; current Spain entitlements and the learning-budget claim remain unresolved.",
     "sources": [
@@ -8720,7 +8795,7 @@
   },
   {
     "id": "squarespace",
-    "reviewed_at": "2026-10-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
     "summary": "Current official careers page reconfirms US-linked health cover, up to 20 weeks paid family leave or local equivalent, fertility and adoption benefits, and behavioral-health programs. Exact parent allocations, financial benefit terms, caregiver leave and learning budget remain unresolved, so no additional signals are confirmed.",
     "sources": [
@@ -8863,9 +8938,9 @@
   },
   {
     "id": "autodesk",
-    "reviewed_at": "2026-10-25",
+    "reviewed_at": "2026-11-26",
     "searched": true,
-    "summary": "Current 2026 US benefits pages reconfirm six paid parental weeks, covered infertility-related services, up to $10,000 annual adoption and fertility-preservation reimbursement, and Parentaly leave-transition coaching. IVF-specific coverage, a professional returnship and several other signals remain unresolved.",
+    "summary": "The 2026 US policy pays the first two weeks of qualifying family caregiver leave at 100%. Six weeks of parental bonding leave remain in force for 2026. The announced 2027 increases are scheduled for a separate review. Health-plan IVF coverage and formal returnship remain unresolved.",
     "sources": [
       {
         "url": "https://benefits.autodesk.com/document/6",
@@ -8881,6 +8956,16 @@
         "url": "https://benefits.autodesk.com/enrolling/benefits-for-your-lifes-journey",
         "title": "Benefits for life's journey",
         "scope": "USA benefits overview"
+      },
+      {
+        "url": "https://benefits.autodesk.com/time-away/leaves-of-absence-other-time-off",
+        "title": "Leaves of absence / other time off",
+        "scope": "Current US paid family caregiver leave"
+      },
+      {
+        "url": "https://benefits.autodesk.com/enrolling/whats-new-for-2027",
+        "title": "What's new for 2027",
+        "scope": "Announced future US benefits changes"
       }
     ],
     "signals": {
@@ -8955,14 +9040,12 @@
         "note": "Self-funded dependent-careFSA and concierge are not childcare subsidy."
       },
       "caregiver_leave": {
-        "status": "unknown",
-        "value": null,
+        "status": "confirmed",
+        "value": true,
         "source_urls": [
-          "https://benefits.autodesk.com/time-away/leaves-of-absence-other-time-off",
-          "https://benefits.autodesk.com/everyday-living/family-support",
-          "https://benefits.autodesk.com/enrolling/eligibility"
+          "https://benefits.autodesk.com/time-away/leaves-of-absence-other-time-off"
         ],
-        "note": "Not established by the reviewed employer sources; unknown is not absence."
+        "note": "In 2026 Autodesk pays the first two weeks at 100% for eligible US employees and interns scheduled at least 20 hours per week who document a qualifying serious health condition of a spouse, domestic partner, parent or child."
       },
       "adoption_support": {
         "status": "confirmed",
@@ -17107,7 +17190,7 @@
   },
   {
     "id": "xaas",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-17",
     "searched": true,
     "summary": "Hamburg XAAS GmbH & Co. KG primary careers confirms childcare subsidy; development roadmap/training alone not annual budget.",
     "sources": [
@@ -17220,7 +17303,7 @@
   },
   {
     "id": "yfood-labs-gmbh",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-17",
     "searched": true,
     "summary": "Munich employer career FAQ states personal learning budget; fitness/HR conversations do not establish mental therapy coverage.",
     "sources": [
@@ -17333,7 +17416,7 @@
   },
   {
     "id": "yoffix",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-17",
     "searched": true,
     "summary": "Berlin employer profile advertises contract/student roles; no scored care entitlements disclosed.",
     "sources": [
@@ -17444,7 +17527,7 @@
   },
   {
     "id": "a-team",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-17",
     "searched": true,
     "summary": "Internal Head of People advert lists 401k, equity and unlimited PTO, no scored health/family entitlements; A.Team builder network contracts must be separated from direct staff.",
     "sources": [
@@ -17555,7 +17638,7 @@
   },
   {
     "id": "autohdr",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-17",
     "searched": true,
     "summary": "Official product website and career search reviewed; no source-supported employee benefit policy retrieved.",
     "sources": [
@@ -17666,7 +17749,7 @@
   },
   {
     "id": "bulldog-digital-media",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-17",
     "searched": true,
     "summary": "UK employer identity confirmed on official agency site; work-life balance and webinars do not prove funded budgets or care benefits. Imported bulldogdigital.com needs identity correction.",
     "sources": [
@@ -17777,7 +17860,7 @@
   },
   {
     "id": "caul-group",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-19",
     "searched": true,
     "summary": "Official site identifies North Carolina residential real-estate team, not Technology. Agent career coaching is not medical/family benefit evidence; employment/contractor eligibility unresolved.",
     "sources": [
@@ -18003,7 +18086,7 @@
   },
   {
     "id": "credit-wellness-llc",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-19",
     "searched": true,
     "summary": "Imported official URL unavailable; searches find mainly contractor ads/reviews and similarly named Inc. No primary employee-policy evidence retrieved; identity and eligibility unresolved.",
     "sources": [
@@ -18114,7 +18197,7 @@
   },
   {
     "id": "dry-ground-ai",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-19",
     "searched": true,
     "summary": "Official AI consulting site and career search reviewed; no qualifying employee benefit policy retrieved.",
     "sources": [
@@ -18225,14 +18308,19 @@
   },
   {
     "id": "everai",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-19",
     "searched": true,
-    "summary": "France-specific full-time role confirms OpenUp sessions and learning funds. Employer prefers B2B contract; don't generalise as salaried-France statutory employment. $100/month insurance allowance alone does not confirm comprehensive coverage.",
+    "summary": "EverAI Limited identity is confirmed by the company-owned site. Current France full-time roles reconfirm unlimited OpenUp psychologist and lifestyle-expert sessions for workers and up to three family members. B2B engagement is preferred; the $100 monthly insurance allowance does not establish comprehensive coverage.",
     "sources": [
       {
-        "url": "https://jobs.ashbyhq.com/everai/d73bb097-8da7-4fb3-bf08-90eba6d39d88/",
-        "title": "Employer source reviewed",
-        "scope": "France-specific full-time role confirms OpenUp sessions and learning funds. Employer prefers B2B contract; don't generalise as salaried-France statutory employment. $100/month insurance allowance alone does not confirm comprehensive coverage."
+        "url": "https://www.everai.ai/",
+        "title": "EverAI official company site",
+        "scope": "EverAI Limited, Malta C107181; official careers link"
+      },
+      {
+        "url": "https://jobs.ashbyhq.com/everai/c4286e43-13f4-49f2-a413-d341ec01815d/",
+        "title": "Senior Affiliate Manager, France",
+        "scope": "Current full-time France role; B2B preferred; OpenUp and learning funds"
       }
     ],
     "signals": {
@@ -18324,15 +18412,15 @@
         "status": "confirmed",
         "value": true,
         "source_urls": [
-          "https://jobs.ashbyhq.com/everai/d73bb097-8da7-4fb3-bf08-90eba6d39d88/"
+          "https://jobs.ashbyhq.com/everai/c4286e43-13f4-49f2-a413-d341ec01815d/"
         ],
-        "note": "France role: unlimited1:1 psychologists/lifestyle experts via OpenUp, up to three family members; B2B preferred."
+        "note": "Current France full-time role confirms unlimited one-to-one sessions with psychologists and lifestyle experts through OpenUp, also available to up to three family members; B2B engagement is preferred."
       },
       "learning_budget": {
         "status": "unknown",
         "value": null,
         "source_urls": [
-          "https://jobs.ashbyhq.com/everai/d73bb097-8da7-4fb3-bf08-90eba6d39d88/"
+          "https://jobs.ashbyhq.com/everai/c4286e43-13f4-49f2-a413-d341ec01815d/"
         ],
         "note": "France role: dedicated learning funds for courses, books, certifications; B2B preferred; no annual amount disclosed. Explicit budget exists, but annual renewal or tuition-reimbursement entitlement not established; no points under strict formula audit."
       }
@@ -18340,7 +18428,7 @@
   },
   {
     "id": "iapwe",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-19",
     "searched": true,
     "summary": "Official page is freelancer membership and job-resource offering, not employee-benefit policy. Subscription resources cannot be counted as company-funded learning.",
     "sources": [
@@ -18451,7 +18539,7 @@
   },
   {
     "id": "mitre-media",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-19",
     "searched": true,
     "summary": "Official media-company site lists Dallas contact address while imported record says Canada; Canadian employee scope unresolved. Excluded MITRE research organisation benefits.",
     "sources": [
@@ -18562,7 +18650,7 @@
   },
   {
     "id": "parkosecure-gmbh",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-21",
     "searched": true,
     "summary": "Primary employer profile and parkosecure.ch identify Swiss Regensdorf business and Switzerland roles, not imported Germany. No evidence for imported14/4 weeks or medical plan.",
     "sources": [

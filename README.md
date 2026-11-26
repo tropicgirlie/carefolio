@@ -58,9 +58,11 @@ The scheduled research workflow checks up to six companies per run, prioritising
 A company enters the public directory only when:
 
 1. Its identity and evidence scope have been reviewed.
-2. Its calculated score is above zero.
-3. Every awarded point has reviewed evidence.
+2. Its dated research record accounts for all 16 signals, including any that are still unknown.
+3. Its calculated score is above zero and every awarded point has reviewed evidence.
 4. Its publication status is verified.
+
+Companies with missing or incomplete research records stay in the research queue. Published scores with unresolved benefits are provisional.
 
 Research updates are prepared locally. They are not published automatically: a reviewed commit and deployment are required.
 

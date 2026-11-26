@@ -9,9 +9,7 @@ type PublicationInput = CareScoreInput & {
 export function publicationStatus(company: PublicationInput) {
   const score = breakdown(company).computed;
   const evidenceBackedPoints = company.research_review?.evidence_backed_points;
-  const allAwardedPointsHaveEvidence = evidenceBackedPoints === undefined || evidenceBackedPoints === score;
-
-  return company.verification_status === 'verified' && score > 0 && allAwardedPointsHaveEvidence
+  return company.verification_status === 'verified' && score > 0 && evidenceBackedPoints === score
     ? 'published' as const
     : 'research_pending' as const;
 }

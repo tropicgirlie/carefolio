@@ -518,6 +518,20 @@
         "scope": "Republic of Ireland employees, July2024–July2025"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "Ireland",
+      "eligibility": "Eligible Medtronic Ireland employees with family-care leave available during the 24-month entitlement window.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Family-care leave that can cover bonding",
+          "duration": "Up to 6 weeks",
+          "pay": "100% of base pay",
+          "source_url": "https://www.medtronic.com/en-ie/our-company/careers/culture.html"
+        }
+      ],
+      "note": "This is a verified bonding component. The full Galway maternity pay schedule remains unresolved."
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -871,6 +885,20 @@
         "scope": "USA"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "US benefits-eligible employees. Pregnancy disability is subject to the plan.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Pregnancy disability",
+          "duration": "First 8 weeks",
+          "pay": "100% of salary",
+          "source_url": "https://usbenefits.microsoft.com/us/en/leave-of-absence.html"
+        }
+      ],
+      "note": "The current employer summary does not state the pay rate for the separate bonding phase."
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -1262,6 +1290,19 @@
         "scope": "USA"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "Qualifying US primary caregivers following birth or adoption.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Primary caregiver leave",
+          "duration": "26 weeks",
+          "pay": "The greater of 100% of base pay or 80% of on-target earnings",
+          "source_url": "https://www.salesforcebenefits.com/us/grow-your-family.html"
+        }
+      ]
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -1665,6 +1706,19 @@
         "scope": "USA"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "Eligible US parents with at least 12 months of employment.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Parental leave",
+          "duration": "Up to 6 calendar months",
+          "pay": "100% pay",
+          "source_url": "https://automattic.com/benefits/"
+        }
+      ]
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -1805,6 +1859,20 @@
         "scope": "USA"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "Eligible GitLab US team members with a qualifying birth or placement during employment.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Parental leave",
+          "duration": "Up to 16 weeks",
+          "pay": "100% of wages, including applicable state benefits",
+          "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/"
+        }
+      ],
+      "note": "The employer tops up applicable state payments. The amount of the top-up varies."
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -2100,6 +2168,20 @@
       "eligibility": "GitLab Ireland Ltd employees taking maternity or adoptive leave",
       "terms": "The handbook describes up to 16 weeks at full salary, including any applicable state benefit. Check individual eligibility and dates with the leave team.",
       "reviewed_at": "2026-11-29"
+    },
+    "maternity_pay_policy": {
+      "market": "Ireland",
+      "eligibility": "Eligible GitLab Ireland Ltd employees taking maternity leave. State benefit eligibility is separate.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Enhanced maternity leave",
+          "duration": "Up to 16 weeks",
+          "pay": "100% of salary, including the applicable state benefit",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/"
+        }
+      ],
+      "note": "Ordinary maternity leave can last 26 weeks. The employer top-up covers up to 16 of those weeks."
     },
     "signals": {
       "ivf_coverage": {
@@ -2886,6 +2968,32 @@
         "scope": "USA"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "US pregnancy disability requires plan eligibility and medical certification. The bonding policy applies to qualifying regular full-time employees.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Pregnancy disability",
+          "duration": "Weeks 2–10 when medically certified",
+          "pay": "80% or 100%, depending on the plan",
+          "source_url": "https://benefits.adobe.com/us/time-off/leaves-of-absence"
+        },
+        {
+          "label": "Parental bonding with FMLA eligibility",
+          "duration": "Up to 16 weeks",
+          "pay": "100% of the applicable salary or target cash compensation",
+          "source_url": "https://benefits.adobe.com/us/time-off/leaves-of-absence"
+        },
+        {
+          "label": "Parental bonding without FMLA eligibility",
+          "duration": "4 weeks for otherwise eligible employees",
+          "pay": "100% of the applicable salary or target cash compensation",
+          "source_url": "https://benefits.adobe.com/us/time-off/leaves-of-absence"
+        }
+      ],
+      "note": "The first disability week uses sick time or available PTO. The bonding rows describe alternative eligibility categories."
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -3909,6 +4017,19 @@
         "scope": "USA"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "US employees covered by Etsy’s gender-neutral parental leave policy.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Parental leave",
+          "duration": "26 weeks",
+          "pay": "100% pay",
+          "source_url": "https://careers.etsy.com/people"
+        }
+      ]
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -4044,6 +4165,25 @@
         "scope": "USA"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "Regular US employees scheduled at least 20 hours per week, after 30 days of service.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Pregnancy recovery",
+          "duration": "6 weeks for vaginal birth or 8 weeks for a C-section",
+          "pay": "100% of base pay",
+          "source_url": "https://www.citibenefits.com/Work-or-Life/Leaves"
+        },
+        {
+          "label": "Parental bonding",
+          "duration": "16 weeks",
+          "pay": "100% of base pay",
+          "source_url": "https://www.citibenefits.com/Work-or-Life/Leaves"
+        }
+      ]
+    },
     "signals": {
       "ivf_coverage": {
         "status": "confirmed",
@@ -4455,6 +4595,20 @@
         "scope": "USA"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "Eligible US employees following birth or adoption.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Parental leave",
+          "duration": "16 weeks",
+          "pay": "100% pay",
+          "source_url": "https://careers.bankofamerica.com/en-us/benefits"
+        }
+      ],
+      "note": "The employer lists up to 26 total weeks. The remaining weeks have separate pay terms."
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -4975,6 +5129,20 @@
         "scope": "UK"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "UK",
+      "eligibility": "UK employees from day one, subject to the qualifying event and leave category.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Equal family leave",
+          "duration": "26 weeks",
+          "pay": "100% pay",
+          "source_url": "https://www.deloitte.com/uk/en/careers/discover-deloitte/family-friendly-flexible-working.html"
+        }
+      ],
+      "note": "Maternity, adoption, surrogacy, paternity and shared parental leave are covered by the policy. Their periods are separate alternatives."
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -5238,6 +5406,31 @@
         "scope": "UK"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "UK",
+      "eligibility": "Employees who qualify under EY UK’s maternity policy.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Enhanced maternity pay",
+          "duration": "Weeks 1–6",
+          "pay": "100% of salary",
+          "source_url": "https://www.ey.com/en_uk/careers/what-its-like-to-work-here/belong"
+        },
+        {
+          "label": "Enhanced maternity pay",
+          "duration": "Weeks 7–31",
+          "pay": "80% of salary",
+          "source_url": "https://www.ey.com/en_uk/careers/what-its-like-to-work-here/belong"
+        },
+        {
+          "label": "Statutory continuation",
+          "duration": "Weeks 32–39",
+          "pay": "Statutory maternity pay only, if eligible",
+          "source_url": "https://www.ey.com/en_uk/careers/what-its-like-to-work-here/belong"
+        }
+      ]
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -5416,6 +5609,25 @@
         "scope": "UK"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "UK",
+      "eligibility": "UK parental support is available from day one. Statutory pay has separate eligibility.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Enhanced maternity leave",
+          "duration": "Up to 22 weeks",
+          "pay": "100% of qualifying payroll cash, including statutory maternity pay",
+          "source_url": "https://www.pwc.co.uk/careers/working-at-pwc/reward-benefits.html"
+        },
+        {
+          "label": "Statutory continuation",
+          "duration": "Up to 17 further weeks",
+          "pay": "Statutory maternity pay only, if eligible",
+          "source_url": "https://www.pwc.co.uk/careers/working-at-pwc/reward-benefits.html"
+        }
+      ]
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -6262,6 +6474,19 @@
         "scope": "Global minimum"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "Switzerland",
+      "eligibility": "Eligible Swiss employees who take the primary-caregiver role.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Primary caregiver leave",
+          "duration": "18 weeks",
+          "pay": "100% pay",
+          "source_url": "https://www.nestle.ch/de/media/pressreleases/mehr_zeit_fur_familie"
+        }
+      ]
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -6447,6 +6672,20 @@
         "scope": "Full-time Ohio role with a published salary band"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "Eligible US parents under the bonding policy. Birth mothers have a separate physical-recovery provision.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Parental bonding",
+          "duration": "8 weeks",
+          "pay": "100% pay",
+          "source_url": "https://us.pg.com/policies-and-practices/employee-policies/"
+        }
+      ],
+      "note": "The employer also lists 8 weeks for physical recovery. The current pay rate for that phase is unresolved."
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -6607,6 +6846,20 @@
         "scope": "Global minimums and France-specific secondary-parent leave"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "France",
+      "eligibility": "Eligible employees in France. The plan covers indefinite contracts and temporary contracts of at least 12 consecutive months.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Documented minimum covering France",
+          "duration": "At least 14 weeks",
+          "pay": "100% pay",
+          "source_url": "https://www.loreal.com/en/press-release/commitments/10-years-of-share-and-care-program/"
+        }
+      ],
+      "note": "The employer separately documents an additional four-week French provision within the local schedule. It can overlap with this minimum. The complete pay schedule remains unresolved."
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -7759,6 +8012,19 @@
         "scope": "Global2023"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "France",
+      "eligibility": "Primary parents covered by the France maternity or adoption policy. Confirm the employing entity and contract terms.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Maternity or adoption leave",
+          "duration": "At least 20 weeks",
+          "pay": "100% pay",
+          "source_url": "https://www.se.com/ww/fr/about-us/newsroom/news/press-releases/schneider-electric-distingu%C3%A9-au-classement-linkedin-top-companies-france-2023-6440f2fa54636f68c9066ef8/"
+        }
+      ]
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -8375,6 +8641,19 @@
         "scope": "USA medical plans; parental no tenure requirement"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "US employees under the new-parent policy. There is no tenure requirement.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Parental leave",
+          "duration": "16 weeks",
+          "pay": "100% pay",
+          "source_url": "https://careers.duolingo.com/benefits"
+        }
+      ]
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",
@@ -9285,6 +9564,26 @@
         "scope": "Announced future US benefits changes"
       }
     ],
+    "maternity_pay_policy": {
+      "market": "USA",
+      "eligibility": "US employees covered by the applicable plans, generally scheduled at least 20 hours per week. Pregnancy disability requires medical certification.",
+      "reviewed_at": "2026-11-29",
+      "phases": [
+        {
+          "label": "Pregnancy disability",
+          "duration": "Typically 6 weeks",
+          "pay": "100% of base pay, with applicable disability offsets",
+          "source_url": "https://benefits.autodesk.com/time-away/leaves-of-absence-other-time-off"
+        },
+        {
+          "label": "Parental bonding",
+          "duration": "6 weeks",
+          "pay": "100% pay, with applicable state offsets",
+          "source_url": "https://benefits.autodesk.com/time-away/leaves-of-absence-other-time-off"
+        }
+      ],
+      "note": "The certified recovery period may vary. Full disability pay is capped at 90 calendar days."
+    },
     "signals": {
       "ivf_coverage": {
         "status": "unknown",

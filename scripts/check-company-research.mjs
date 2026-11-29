@@ -19,6 +19,21 @@ for (const company of COMPANIES) {
   const review = reviews.find(r => r.id === company.id);
   assert(review?.searched, company.id);
   assert.equal(Object.keys(review.signals).length, 16);
+  const policy = review.maternity_pay_policy;
+  if (policy) {
+    assert.equal(policy.market, company.country);
+    assert.equal(review.signals.maternity_leave_weeks.status, 'confirmed');
+    assert.match(policy.reviewed_at, /^\d{4}-\d{2}-\d{2}$/);
+    assert.equal(new Date(policy.reviewed_at).toISOString().slice(0, 10), policy.reviewed_at);
+    assert(policy.eligibility.trim());
+    assert(policy.phases.length > 0);
+    for (const phase of policy.phases) {
+      assert(phase.label.trim() && phase.duration.trim() && phase.pay.trim());
+      assert.equal(new URL(phase.source_url).protocol, 'https:');
+    }
+    assert.deepEqual(feed.companies.find(row => row.id === company.id)?.maternity_pay_policy, policy);
+    assert.equal(breakdown({ ...company, maternity_pay_policy: undefined }).computed, company.carefolio_score);
+  }
   for (const [field, finding] of Object.entries(review.signals)) {
     if (['confirmed', 'contradicted'].includes(finding.status)) {
       assert(finding.source_urls.length, `${company.id}.${field}: source required`);
@@ -39,6 +54,8 @@ const euro = COMPANIES.find(c => c.id === 'eurofins-ireland');
 assert.equal(euro.carefolio_score, 23);
 assert.equal(euro.maternity_leave_weeks, 12);
 assert(euro.employee_report);
+assert.equal(euro.maternity_pay_policy, undefined);
+assert.equal(COMPANIES.find(c => c.id === 'gitlab-france-sas').maternity_pay_policy, undefined);
 assert.equal(COMPANIES.find(c => c.id === 'payroc-ireland').carefolio_score, 5);
 assert.equal(COMPANIES.find(c => c.id === 'simple-first-consulting-gmbh').carefolio_score, 6);
 assert.equal(COMPANIES.find(c => c.id === 'wintama-it-solutions-gmbh').carefolio_score, 4);

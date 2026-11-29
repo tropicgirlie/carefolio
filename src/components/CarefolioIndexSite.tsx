@@ -168,6 +168,7 @@ export function CompanyEvidencePage({ record }: { record: ScoredIndexRecord }) {
   const local = find('local', 'minimum');
   const unknown = find('unresolved');
   const review = record.researchReview;
+  const maternityPay = record.maternityPayPolicy;
   return <Layout>
     <section className="cf-company-head"><div className="cf-frame">
       <Link className="cf-back" to="/directory">← Employer directory</Link>
@@ -176,6 +177,17 @@ export function CompanyEvidencePage({ record }: { record: ScoredIndexRecord }) {
     </div></section>
     <section className="cf-company-body"><div className="cf-frame cf-company-columns">
       <div>
+        {maternityPay && <section className="cf-signal-group cf-policy-list">
+          <h2>Maternity pay phases · {maternityPay.market}</h2>
+          <p>{maternityPay.eligibility}</p>
+          <small>Reviewed <time dateTime={maternityPay.reviewed_at}>{maternityPay.reviewed_at}</time></small>
+          {maternityPay.phases.map(phase => <article className="cf-policy-finding" key={phase.label + phase.duration}>
+            <h3>{phase.label}</h3>
+            <p>{phase.duration} · {phase.pay}</p>
+            <a href={phase.source_url} rel="noreferrer" target="_blank">Read source <ExternalLink size={13} /></a>
+          </article>)}
+          {maternityPay.note && <p>{maternityPay.note}</p>}
+        </section>}
         {local.length ? <PolicyList title="Documented local policies and practices" findings={local} />
           : <><h2>Local policy evidence</h2><p>Carefolio is still verifying the local terms for this employer.</p></>}
         <PolicyList title="Group or other-market evidence" findings={find('otherScope')} />

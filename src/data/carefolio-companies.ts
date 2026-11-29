@@ -1,6 +1,14 @@
 import { breakdown } from '../lib/careScore'
 import { applyCompanyResearch } from '../lib/company-research'
 
+export type MaternityPayPolicy = {
+  market: string
+  eligibility: string
+  reviewed_at: string
+  note?: string
+  phases: { label: string; duration: string; pay: string; source_url: string }[]
+}
+
 export interface Company {
   research_review?: {
     reviewed_at: string
@@ -12,6 +20,7 @@ export interface Company {
     unresolved_signals: number
   }
   parent_company_id?: string
+  maternity_pay_policy?: MaternityPayPolicy
   public_benefits_guide?: { source_url: string; market: string; eligibility: string; terms: string; reviewed_at: string }
   benefit_evidence?: Record<string, { paid_parental_leave?: true; status: 'confirmed' | 'unavailable' | 'unknown'; source_url?: string; locations?: string[]; employment_types?: string[]; verified_at?: string; value?: number; note?: string }>
   id: string

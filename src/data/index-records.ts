@@ -27,6 +27,7 @@ export type IndexRecord = {
   employeeReport?: (typeof COMPANIES)[number]['employee_report'];
   researchReview?: (typeof COMPANIES)[number]['research_review'];
   publicGuide?: (typeof COMPANIES)[number]['public_benefits_guide'];
+  maternityPayPolicy?: Company['maternity_pay_policy'];
 };
 
 const signalFields: Record<string, keyof CareScoreInput> = {
@@ -107,6 +108,7 @@ export const indexRecords: IndexRecord[] = COMPANIES
       employeeReport: company.employee_report,
       researchReview: company.research_review,
       publicGuide: company.public_benefits_guide,
+      maternityPayPolicy: company.maternity_pay_policy,
       scope: `${company.employee_report ? `${company.employee_report.scope} · ` : ''}${company.remote_policy} · ${company.evidence ? `${Object.keys(company.evidence).length} signal sources linked` : 'signal sources being reconciled'}`,
       status: company.employee_report && (company.research_review?.employee_reported_points ?? 0) > 0
         ? 'Employee reported · pending review'

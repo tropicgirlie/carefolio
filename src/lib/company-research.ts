@@ -3,7 +3,15 @@ import { breakdown } from './careScore';
 import type { Company } from '../data/carefolio-companies';
 
 type Finding = { status: string; value: boolean | number | null; note: string; source_urls: string[]; value_basis?: string; paid_parental_leave?: boolean; reviewed_at?: string; employment_types?: string[] };
-type Review = { public_benefits_guide?: Company['public_benefits_guide']; id: string; searched: boolean; reviewed_at: string; summary: string; signals: Record<string, Finding> };
+type Review = {
+  public_benefits_guide?: Company['public_benefits_guide'];
+  maternity_pay_policy?: Company['maternity_pay_policy'];
+  id: string;
+  searched: boolean;
+  reviewed_at: string;
+  summary: string;
+  signals: Record<string, Finding>;
+};
 const byId = new Map((reviews as Review[]).map(review => [review.id, review]));
 
 const reviewFields = [
@@ -101,6 +109,7 @@ export function applyCompanyResearch(company: Company): Company {
   return {
     ...updated,
     ...(review.public_benefits_guide ? { public_benefits_guide: review.public_benefits_guide } : {}),
+    ...(review.maternity_pay_policy?.market === company.country ? { maternity_pay_policy: review.maternity_pay_policy } : {}),
     verification_status: newlyReviewed ? 'verified' : company.verification_status,
     last_reviewed: review.reviewed_at,
     benefit_evidence,

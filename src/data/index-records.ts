@@ -23,6 +23,7 @@ export type IndexRecord = {
   sources: EvidenceSource[];
   employeeReport?: (typeof COMPANIES)[number]['employee_report'];
   researchReview?: (typeof COMPANIES)[number]['research_review'];
+  publicGuide?: (typeof COMPANIES)[number]['public_benefits_guide'];
 };
 
 const signalLabels = new Map(SIGNALS.map((signal) => [signal.key, signal.label]));
@@ -58,6 +59,7 @@ export const indexRecords: IndexRecord[] = COMPANIES
     remotePolicy: company.remote_policy,
     employeeReport: company.employee_report,
     researchReview: company.research_review,
+    publicGuide: company.public_benefits_guide,
     scope: `${company.employee_report ? `${company.employee_report.scope} · ` : ''}${company.remote_policy} · ${company.evidence ? `${Object.keys(company.evidence).length} signal sources linked` : 'signal sources being reconciled'}`,
     status: company.employee_report && (company.research_review?.employee_reported_points ?? 0) > 0
       ? 'Employee reported · pending review'

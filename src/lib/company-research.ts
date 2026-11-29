@@ -2,8 +2,8 @@ import reviews from '../data/company-research.json';
 import { breakdown } from './careScore';
 import type { Company } from '../data/carefolio-companies';
 
-type Finding = { status: string; value: boolean | number | null; note: string; source_urls: string[]; value_basis?: string };
-type Review = { id: string; searched: boolean; reviewed_at: string; summary: string; signals: Record<string, Finding> };
+type Finding = { status: string; value: boolean | number | null; note: string; source_urls: string[]; value_basis?: string; paid_parental_leave?: boolean; reviewed_at?: string; employment_types?: string[] };
+type Review = { public_benefits_guide?: Company['public_benefits_guide']; id: string; searched: boolean; reviewed_at: string; summary: string; signals: Record<string, Finding> };
 const byId = new Map((reviews as Review[]).map(review => [review.id, review]));
 
 const reviewFields = [
@@ -84,8 +84,9 @@ export function applyCompanyResearch(company: Company): Company {
       status: confirmed && !component ? (finding.value === false ? 'unavailable' : 'confirmed') : 'unknown',
       ...(url ? { source_url: url } : {}),
       locations: [field === 'women_leadership_percent' && company.id === 'eurofins-ireland' ? 'Global group' : company.country],
-      employment_types: ['See source and eligibility note'],
-      verified_at: review.reviewed_at,
+      ...(finding.paid_parental_leave && confirmed && !component ? { paid_parental_leave: true as const } : {}),
+      employment_types: finding.employment_types ?? ['See source and eligibility note'],
+      verified_at: finding.reviewed_at ?? review.reviewed_at,
       ...(confirmed && typeof finding.value === 'number' ? { value: finding.value } : {}),
       note: (prefix + finding.note).slice(0, 1000),
     };
@@ -99,6 +100,7 @@ export function applyCompanyResearch(company: Company): Company {
   const newlyReviewed = ['payroc-ireland', 'coalition-technologies'].includes(company.id) && score > 0 && score === sourcePoints;
   return {
     ...updated,
+    ...(review.public_benefits_guide ? { public_benefits_guide: review.public_benefits_guide } : {}),
     verification_status: newlyReviewed ? 'verified' : company.verification_status,
     last_reviewed: review.reviewed_at,
     benefit_evidence,

@@ -1780,9 +1780,9 @@
   },
   {
     "id": "gitlab",
-    "reviewed_at": "2026-09-25",
+    "reviewed_at": "2026-11-29",
     "searched": true,
-    "summary": "US16 weeks parental leave and paid caregiving confirmed. Handbook is extensive; fertility coverage is listed but IVF/beyond-IVF specificity needs plan review. Parental transition coaching is not a career-break returnship.",
+    "summary": "US evidence supports paid parental and caregiver leave, health insurance and backup childcare. The November review added the Vivvi benefit to the evidence on file.",
     "sources": [
       {
         "url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
@@ -1810,25 +1810,29 @@
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "fertility_support": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "menopause_support": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "period_leave": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "maternity_leave_weeks": {
         "status": "confirmed",
@@ -1836,7 +1840,8 @@
         "source_urls": [
           "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/"
         ],
-        "note": "US16 weeks100% pay; offsets statutory benefits."
+        "note": "US16 weeks100% pay; offsets statutory benefits.",
+        "reviewed_at": "2026-09-25"
       },
       "paternity_leave_weeks": {
         "status": "confirmed",
@@ -1844,13 +1849,21 @@
         "source_urls": [
           "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/"
         ],
-        "note": "US16 weeks100% pay; all eligible new parents."
+        "note": "GitLab tops up applicable state disability or paid family leave payments to full pay for 16 weeks when a child is born or adopted during employment.",
+        "reviewed_at": "2026-11-29",
+        "paid_parental_leave": true,
+        "employment_types": [
+          "Employees"
+        ]
       },
       "childcare_support": {
-        "status": "unknown",
-        "value": null,
-        "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "status": "confirmed",
+        "value": true,
+        "note": "The US Vivvi benefit includes center-based and in-home backup childcare and reimbursement for backup care.",
+        "source_urls": [
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#vivvi-caregiving-benefits"
+        ],
+        "reviewed_at": "2026-11-29"
       },
       "caregiver_leave": {
         "status": "confirmed",
@@ -1858,37 +1871,43 @@
         "source_urls": [
           "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/"
         ],
-        "note": "Family-member medical leave100% pay up to25 working days; eligibility applies."
+        "note": "Family-member medical leave100% pay up to25 working days; eligibility applies.",
+        "reviewed_at": "2026-09-25"
       },
       "adoption_support": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "return_to_work_program": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "women_leadership_percent": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "equal_pay_audited": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "pay_transparency": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "health_insurance": {
         "status": "confirmed",
@@ -1896,19 +1915,155 @@
         "source_urls": [
           "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/"
         ],
-        "note": "2026 US Cigna medical plans described."
+        "note": "2026 US Cigna medical plans described.",
+        "reviewed_at": "2026-09-25"
       },
       "mental_health_budget": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
       },
       "learning_budget": {
         "status": "unknown",
         "value": null,
         "source_urls": [],
-        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        "note": "No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "reviewed_at": "2026-09-25"
+      }
+    },
+    "public_benefits_guide": {
+      "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+      "market": "United States",
+      "eligibility": "Employees whose child is born or adopted during employment",
+      "terms": "16 weeks at full pay, including applicable state disability or paid family leave payments.",
+      "reviewed_at": "2026-11-29"
+    }
+  },
+  {
+    "id": "gitlab-france-sas",
+    "searched": true,
+    "reviewed_at": "2026-11-29",
+    "summary": "The French entity handbook documents employer-funded supplementary medical coverage from hire. Local leave terms still need verification.",
+    "sources": [
+      {
+        "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/",
+        "title": "GitLab France S.A.S. benefits",
+        "scope": "French entity employees"
+      },
+      {
+        "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33754",
+        "title": "Employer supplementary health obligations",
+        "scope": "French statutory baseline"
+      }
+    ],
+    "signals": {
+      "ivf_coverage": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "fertility_support": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "menopause_support": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "period_leave": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "maternity_leave_weeks": {
+        "status": "unknown",
+        "value": null,
+        "note": "The handbook describes a salary top-up for the first 16 weeks. The enhancement above applicable collective-agreement entitlements still requires verification.",
+        "source_urls": [
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/"
+        ]
+      },
+      "paternity_leave_weeks": {
+        "status": "unknown",
+        "value": null,
+        "note": "The handbook lists 28 days of leave and a 16-week top-up. The employer-funded duration needs clarification.",
+        "source_urls": [
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/"
+        ]
+      },
+      "childcare_support": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "caregiver_leave": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "adoption_support": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "return_to_work_program": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "women_leadership_percent": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "equal_pay_audited": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "pay_transparency": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "health_insurance": {
+        "status": "confirmed",
+        "value": true,
+        "employment_types": [
+          "Employees"
+        ],
+        "note": "From hire, GitLab France S.A.S. pays the full employee AXA medical premium and 66% of eligible dependent premiums. This employer contribution exceeds the general French statutory minimum.",
+        "source_urls": [
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/",
+          "https://entreprendre.service-public.gouv.fr/vosdroits/F33754"
+        ]
+      },
+      "mental_health_budget": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
+      },
+      "learning_budget": {
+        "status": "unknown",
+        "value": null,
+        "note": "This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "source_urls": []
       }
     }
   },
@@ -2135,7 +2290,9 @@
       "pay_transparency": {
         "status": "confirmed",
         "value": true,
-        "source_urls": ["https://careers.datadoghq.com/detail/8238495/"],
+        "source_urls": [
+          "https://careers.datadoghq.com/detail/8238495/"
+        ],
         "note": "The employer advertises a yearly salary range for the same role in Boston, New York and San Francisco."
       },
       "health_insurance": {

@@ -61,6 +61,9 @@
     <loc>https://www.carefolio.io/companies/salesforce</loc>
   </url>
   <url>
+    <loc>https://www.carefolio.io/companies/gitlab</loc>
+  </url>
+  <url>
     <loc>https://www.carefolio.io/companies/google</loc>
   </url>
   <url>
@@ -77,9 +80,6 @@
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/airbnb</loc>
-  </url>
-  <url>
-    <loc>https://www.carefolio.io/companies/gitlab</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/jnj</loc>
@@ -173,6 +173,9 @@
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/everai</loc>
+  </url>
+  <url>
+    <loc>https://www.carefolio.io/companies/gitlab-france-sas</loc>
   </url>
   <url>
     <loc>https://www.carefolio.io/companies/lululemon</loc>

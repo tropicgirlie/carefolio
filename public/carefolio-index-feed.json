@@ -1,7 +1,7 @@
 {
   "schema_version": "carefolio-index-feed/v2",
   "care_score_version": "1.1.0",
-  "generated_at": "2026-11-26T11:09:19.103Z",
+  "generated_at": "2026-11-29T00:52:50.715Z",
   "companies": [
     {
       "id": "microsoft",
@@ -4144,6 +4144,262 @@
       "evidence_status": "Research reviewed · provisional"
     },
     {
+      "id": "gitlab",
+      "name": "GitLab",
+      "industry": "Technology",
+      "country": "USA",
+      "remote_policy": "Fully Remote",
+      "website": "https://about.gitlab.com/jobs",
+      "maternity_leave_weeks": 16,
+      "paternity_leave_weeks": 16,
+      "ivf_coverage": false,
+      "fertility_support": false,
+      "childcare_support": true,
+      "caregiver_leave": true,
+      "adoption_support": false,
+      "learning_budget": false,
+      "health_insurance": true,
+      "menopause_support": false,
+      "period_leave": false,
+      "return_to_work_program": false,
+      "equal_pay_audited": false,
+      "pay_transparency": false,
+      "mental_health_budget": false,
+      "women_leadership_percent": null,
+      "carefolio_score": 34,
+      "verification_status": "verified",
+      "evidence": {
+        "maternity_leave_weeks": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+        "paternity_leave_weeks": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+        "childcare_support": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#vivvi-caregiving-benefits",
+        "caregiver_leave": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+        "health_insurance": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/"
+      },
+      "evidence_notes": {
+        "ivf_coverage": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "fertility_support": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "menopause_support": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "period_leave": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "maternity_leave_weeks": "US16 weeks100% pay; offsets statutory benefits.",
+        "paternity_leave_weeks": "GitLab tops up applicable state disability or paid family leave payments to full pay for 16 weeks when a child is born or adopted during employment.",
+        "childcare_support": "The US Vivvi benefit includes center-based and in-home backup childcare and reimbursement for backup care.",
+        "caregiver_leave": "Family-member medical leave100% pay up to25 working days; eligibility applies.",
+        "adoption_support": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "return_to_work_program": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "women_leadership_percent": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "equal_pay_audited": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "pay_transparency": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "health_insurance": "2026 US Cigna medical plans described.",
+        "mental_health_budget": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
+        "learning_budget": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+      },
+      "public_benefits_guide": {
+        "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+        "market": "United States",
+        "eligibility": "Employees whose child is born or adopted during employment",
+        "terms": "16 weeks at full pay, including applicable state disability or paid family leave payments.",
+        "reviewed_at": "2026-11-29"
+      },
+      "last_reviewed": "2026-11-29",
+      "benefit_evidence": {
+        "ivf_coverage": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "fertility_support": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "menopause_support": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "period_leave": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "maternity_leave_weeks": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "value": 16,
+          "note": "US16 weeks100% pay; offsets statutory benefits."
+        },
+        "paternity_leave_weeks": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+          "locations": [
+            "USA"
+          ],
+          "paid_parental_leave": true,
+          "employment_types": [
+            "Employees"
+          ],
+          "verified_at": "2026-11-29",
+          "value": 16,
+          "note": "GitLab tops up applicable state disability or paid family leave payments to full pay for 16 weeks when a child is born or adopted during employment."
+        },
+        "childcare_support": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#vivvi-caregiving-benefits",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "The US Vivvi benefit includes center-based and in-home backup childcare and reimbursement for backup care."
+        },
+        "caregiver_leave": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Family-member medical leave100% pay up to25 working days; eligibility applies."
+        },
+        "adoption_support": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "return_to_work_program": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "women_leadership_percent": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "equal_pay_audited": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "pay_transparency": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "health_insurance": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "2026 US Cigna medical plans described."
+        },
+        "mental_health_budget": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        },
+        "learning_budget": {
+          "status": "unknown",
+          "locations": [
+            "USA"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-09-25",
+          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
+        }
+      },
+      "research_review": {
+        "reviewed_at": "2026-11-29",
+        "summary": "US evidence supports paid parental and caregiver leave, health insurance and backup childcare. The November review added the Vivvi benefit to the evidence on file.",
+        "source_supported_points": 34,
+        "employee_reported_points": 0,
+        "evidence_backed_points": 34,
+        "evidence_coverage_percent": 100,
+        "unresolved_signals": 11
+      },
+      "rank": 17,
+      "evidence_status": "Research reviewed · provisional"
+    },
+    {
       "id": "google",
       "name": "Google (Alphabet)",
       "industry": "Technology",
@@ -4390,7 +4646,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 12
       },
-      "rank": 17,
+      "rank": 18,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -4645,7 +4901,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 18,
+      "rank": 19,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -4915,7 +5171,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 11
       },
-      "rank": 19,
+      "rank": 20,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -5185,7 +5441,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 11
       },
-      "rank": 20,
+      "rank": 21,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -5455,7 +5711,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 21,
+      "rank": 22,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -5702,252 +5958,6 @@
         "source_supported_points": 30,
         "employee_reported_points": 0,
         "evidence_backed_points": 30,
-        "evidence_coverage_percent": 100,
-        "unresolved_signals": 12
-      },
-      "rank": 22,
-      "evidence_status": "Research reviewed · provisional"
-    },
-    {
-      "id": "gitlab",
-      "name": "GitLab",
-      "industry": "Technology",
-      "country": "USA",
-      "remote_policy": "Fully Remote",
-      "website": "https://about.gitlab.com/jobs",
-      "maternity_leave_weeks": 16,
-      "paternity_leave_weeks": 16,
-      "ivf_coverage": false,
-      "fertility_support": false,
-      "childcare_support": false,
-      "caregiver_leave": true,
-      "adoption_support": false,
-      "learning_budget": false,
-      "health_insurance": true,
-      "menopause_support": false,
-      "period_leave": false,
-      "return_to_work_program": false,
-      "equal_pay_audited": false,
-      "pay_transparency": false,
-      "mental_health_budget": false,
-      "women_leadership_percent": null,
-      "carefolio_score": 27,
-      "verification_status": "verified",
-      "evidence": {
-        "maternity_leave_weeks": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
-        "paternity_leave_weeks": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
-        "caregiver_leave": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
-        "health_insurance": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/"
-      },
-      "evidence_notes": {
-        "ivf_coverage": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "fertility_support": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "menopause_support": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "period_leave": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "maternity_leave_weeks": "US16 weeks100% pay; offsets statutory benefits.",
-        "paternity_leave_weeks": "US16 weeks100% pay; all eligible new parents.",
-        "childcare_support": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "caregiver_leave": "Family-member medical leave100% pay up to25 working days; eligibility applies.",
-        "adoption_support": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "return_to_work_program": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "women_leadership_percent": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "equal_pay_audited": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "pay_transparency": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "health_insurance": "2026 US Cigna medical plans described.",
-        "mental_health_budget": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence.",
-        "learning_budget": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-      },
-      "last_reviewed": "2026-09-25",
-      "benefit_evidence": {
-        "ivf_coverage": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "fertility_support": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "menopause_support": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "period_leave": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "maternity_leave_weeks": {
-          "status": "confirmed",
-          "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "value": 16,
-          "note": "US16 weeks100% pay; offsets statutory benefits."
-        },
-        "paternity_leave_weeks": {
-          "status": "confirmed",
-          "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "value": 16,
-          "note": "US16 weeks100% pay; all eligible new parents."
-        },
-        "childcare_support": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "caregiver_leave": {
-          "status": "confirmed",
-          "source_url": "https://handbook.gitlab.com/handbook/people-policies/leave-of-absence/us/",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Family-member medical leave100% pay up to25 working days; eligibility applies."
-        },
-        "adoption_support": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "return_to_work_program": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "women_leadership_percent": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "equal_pay_audited": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "pay_transparency": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "health_insurance": {
-          "status": "confirmed",
-          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/inc-benefits-us/",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "2026 US Cigna medical plans described."
-        },
-        "mental_health_budget": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        },
-        "learning_budget": {
-          "status": "unknown",
-          "locations": [
-            "USA"
-          ],
-          "employment_types": [
-            "See source and eligibility note"
-          ],
-          "verified_at": "2026-09-25",
-          "note": "Unresolved; not evidence of absence. No sufficiently specific, current employer evidence established for this signal and country in reviewed sources; unknown is not absence."
-        }
-      },
-      "research_review": {
-        "reviewed_at": "2026-09-25",
-        "summary": "US16 weeks parental leave and paid caregiving confirmed. Handbook is extensive; fertility coverage is listed but IVF/beyond-IVF specificity needs plan review. Parental transition coaching is not a career-break returnship.",
-        "source_supported_points": 27,
-        "employee_reported_points": 0,
-        "evidence_backed_points": 27,
         "evidence_coverage_percent": 100,
         "unresolved_signals": 12
       },
@@ -13861,6 +13871,249 @@
       "evidence_status": "Research reviewed · provisional"
     },
     {
+      "id": "gitlab-france-sas",
+      "parent_company_id": "gitlab",
+      "name": "GitLab France S.A.S.",
+      "industry": "Technology",
+      "country": "France",
+      "remote_policy": "Fully Remote",
+      "website": "https://about.gitlab.com/jobs",
+      "maternity_leave_weeks": null,
+      "paternity_leave_weeks": null,
+      "women_leadership_percent": null,
+      "ivf_coverage": false,
+      "fertility_support": false,
+      "childcare_support": false,
+      "caregiver_leave": false,
+      "adoption_support": false,
+      "learning_budget": false,
+      "health_insurance": true,
+      "menopause_support": false,
+      "period_leave": false,
+      "return_to_work_program": false,
+      "equal_pay_audited": false,
+      "pay_transparency": false,
+      "mental_health_budget": false,
+      "carefolio_score": 5,
+      "verification_status": "verified",
+      "evidence": {
+        "maternity_leave_weeks": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/",
+        "paternity_leave_weeks": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/",
+        "health_insurance": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/"
+      },
+      "evidence_notes": {
+        "ivf_coverage": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "fertility_support": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "menopause_support": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "period_leave": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "maternity_leave_weeks": "Unresolved; not evidence of absence. The handbook describes a salary top-up for the first 16 weeks. The enhancement above applicable collective-agreement entitlements still requires verification.",
+        "paternity_leave_weeks": "Unresolved; not evidence of absence. The handbook lists 28 days of leave and a 16-week top-up. The employer-funded duration needs clarification.",
+        "childcare_support": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "caregiver_leave": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "adoption_support": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "return_to_work_program": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "women_leadership_percent": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "equal_pay_audited": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "pay_transparency": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "health_insurance": "From hire, GitLab France S.A.S. pays the full employee AXA medical premium and 66% of eligible dependent premiums. This employer contribution exceeds the general French statutory minimum.",
+        "mental_health_budget": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S.",
+        "learning_budget": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+      },
+      "last_reviewed": "2026-11-29",
+      "benefit_evidence": {
+        "ivf_coverage": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "fertility_support": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "menopause_support": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "period_leave": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "maternity_leave_weeks": {
+          "status": "unknown",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The handbook describes a salary top-up for the first 16 weeks. The enhancement above applicable collective-agreement entitlements still requires verification."
+        },
+        "paternity_leave_weeks": {
+          "status": "unknown",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The handbook lists 28 days of leave and a 16-week top-up. The employer-funded duration needs clarification."
+        },
+        "childcare_support": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "caregiver_leave": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "adoption_support": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "return_to_work_program": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "women_leadership_percent": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "equal_pay_audited": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "pay_transparency": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "health_insurance": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/france-sas/",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "Employees"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "From hire, GitLab France S.A.S. pays the full employee AXA medical premium and 66% of eligible dependent premiums. This employer contribution exceeds the general French statutory minimum."
+        },
+        "mental_health_budget": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        },
+        "learning_budget": {
+          "status": "unknown",
+          "locations": [
+            "France"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. This review has yet to verify the qualifying terms for employees of GitLab France S.A.S."
+        }
+      },
+      "research_review": {
+        "reviewed_at": "2026-11-29",
+        "summary": "The French entity handbook documents employer-funded supplementary medical coverage from hire. Local leave terms still need verification.",
+        "source_supported_points": 5,
+        "employee_reported_points": 0,
+        "evidence_backed_points": 5,
+        "evidence_coverage_percent": 100,
+        "unresolved_signals": 15
+      },
+      "rank": 55,
+      "evidence_status": "Research reviewed · provisional"
+    },
+    {
       "id": "lululemon",
       "name": "Lululemon",
       "industry": "Retail",
@@ -14125,7 +14378,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 55,
+      "rank": 56,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -14394,7 +14647,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 56,
+      "rank": 57,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -14663,7 +14916,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 57,
+      "rank": 58,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -14931,7 +15184,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 58,
+      "rank": 59,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -15173,7 +15426,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 59,
+      "rank": 60,
       "evidence_status": "Research reviewed · provisional"
     }
   ],

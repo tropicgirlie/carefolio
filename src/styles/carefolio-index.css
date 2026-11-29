@@ -73,3 +73,26 @@
 .cf-map-inspector span { color: #5635BD; }
 .cf-map-inspector b { font-size: 15px; }
 @media (max-width: 760px) { .cf-evidence-map { width: min(100%, 320px); }.cf-signal-dot { transform: rotate(var(--angle)) translateY(-132px) rotate(calc(-1 * var(--angle))); }.cf-signal-dot.is-active { transform: rotate(var(--angle)) translateY(-132px) rotate(calc(-1 * var(--angle))); }.cf-map-center { inset: 24%; }.cf-map-center img { width: 82px; height: 82px; }.cf-map-inspector { bottom: 0; } }
+
+.cf-policy-filters { grid-template-columns: 1.15fr .7fr 1.2fr; margin-top: 20px; }
+.cf-policy-grid { grid-template-columns: 1.1fr 1.5fr 110px 16px; padding-left: 0; }
+.cf-policy-grid time, .cf-policy-finding small { color: var(--cf-muted); font-size: 12px; }
+.cf-policy-list:first-child { margin-top: 0; }
+.cf-policy-list h2 { margin-bottom: 12px; }
+.cf-policy-finding { padding: 18px 0; border-top: 1px solid var(--cf-line); }
+.cf-policy-finding h3 { text-transform: none; letter-spacing: 0; font: 600 17px 'Public Sans', sans-serif; }
+.cf-policy-finding p, .cf-policy-details p, .cf-guide p { line-height: 1.65; margin: 8px 0; }
+.cf-policy-finding small { display: block; }
+.cf-policy-finding a, .cf-guide a { display: inline-flex; gap: 6px; align-items: center; margin-top: 9px; text-decoration: underline; }
+.cf-policy-details { border-top: 1px solid var(--cf-line); margin-top: 24px; padding: 16px 0; }
+.cf-policy-details:first-child { margin-top: 0; border: 0; }
+.cf-policy-details summary { cursor: pointer; font-weight: 600; }
+.cf-policy-details[open] summary { margin-bottom: 18px; }
+.cf-policy-details li { margin: 5px 0; }
+.cf-policy-details .cf-signal-row { color: var(--cf-ink); }
+@media (max-width: 760px) {
+  .cf-policy-filters { grid-template-columns: 1fr; }
+  .cf-policy-grid.cf-company-row { grid-template-columns: minmax(0, 1fr) 16px; gap: 6px 12px; }
+  .cf-policy-grid.cf-company-row > span, .cf-policy-grid.cf-company-row > time { grid-column: 1; }
+  .cf-policy-grid.cf-company-row > svg { grid-column: 2; grid-row: 1; }
+}

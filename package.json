@@ -63,6 +63,7 @@
     "dev": "vite",
     "prebuild": "node scripts/sync-journal.mjs && node scripts/generate-carefolio-feed.mjs && node scripts/generate-sitemap.mjs && npm run test:care-score",
     "build": "vite build",
+    "postbuild": "node scripts/generate-policy-pages.mjs",
     "sync-journal": "node scripts/sync-journal.mjs",
     "test:care-score": "node scripts/check-care-score.mjs"
   }

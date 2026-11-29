@@ -2,6 +2,10 @@
   "buildCommand": "npm run build",
   "outputDirectory": "build",
   "rewrites": [
+    { "source": "/directory", "destination": "/policy-pages/directory.html" },
+    { "source": "/methodology", "destination": "/policy-pages/methodology.html" },
+    { "source": "/corrections", "destination": "/policy-pages/corrections.html" },
+    { "source": "/companies/:id", "destination": "/policy-pages/companies/:id.html" },
     {
       "source": "/(.*)",
       "destination": "/index.html"

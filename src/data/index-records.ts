@@ -1,5 +1,6 @@
 import { breakdown, tierFor, SIGNALS, type CareScoreInput } from '../lib/careScore';
-import { COMPANIES } from './carefolio-companies';
+import research from './company-research.json';
+import { COMPANIES, type Company } from './carefolio-companies';
 import { publicationStatus } from '../lib/company-publication';
 
 export type EvidenceStatus = 'Indexed' | 'Employer confirmed' | 'Evidence reviewed' | 'Employee reported · pending review' | 'Research reviewed · provisional';
@@ -21,24 +22,55 @@ export type IndexRecord = {
   lastReviewed: string;
   inputs: CareScoreInput;
   sources: EvidenceSource[];
+  findings: PolicyFinding[];
   documentedLocalSignals: string[];
   employeeReport?: (typeof COMPANIES)[number]['employee_report'];
   researchReview?: (typeof COMPANIES)[number]['research_review'];
   publicGuide?: (typeof COMPANIES)[number]['public_benefits_guide'];
 };
 
-const signalLabels = new Map(SIGNALS.map((signal) => [signal.key, signal.label]));
+const signalFields: Record<string, keyof CareScoreInput> = {
+  ivf: 'ivf_coverage', fertility: 'fertility_support', menopause: 'menopause_support', period: 'period_leave',
+  maternity: 'maternity_leave_weeks', paternity: 'paternity_leave_weeks', childcare: 'childcare_support',
+  caregiver: 'caregiver_leave', adoption: 'adoption_support', rtw: 'return_to_work_program',
+  women_leaders: 'women_leadership_percent', equal_pay: 'equal_pay_audited', pay_transparency: 'pay_transparency',
+  health: 'health_insurance', mental_health: 'mental_health_budget', learning: 'learning_budget',
+};
 
-// A directory filter asks for published evidence in the reviewed market. The
-// research score may additionally include group statistics or employee reports.
-function documentedLocalSignals(company: (typeof COMPANIES)[number]): string[] {
-  const localInputs: Record<string, number | boolean> = {};
-  for (const [key, evidence] of Object.entries(company.benefit_evidence ?? {})) {
-    if (evidence.status !== 'confirmed' || !evidence.source_url || !evidence.locations?.includes(company.country)) continue;
-    const value = company[key as keyof typeof company];
-    if (typeof value === 'number' || typeof value === 'boolean') localInputs[key] = value;
-  }
-  return breakdown(localInputs).signals.filter(signal => signal.earned > 0).map(signal => signal.key);
+type FindingState = 'local' | 'minimum' | 'otherScope' | 'reported' | 'unavailable' | 'unresolved';
+type ResearchSignal = { status: string; value_basis?: string };
+const reviews = new Map<string, Record<string, ResearchSignal>>(research.map(review => [review.id, review.signals]));
+export type PolicyFinding = {
+  key: string; label: string; state: FindingState; note?: string; url?: string;
+  eligible?: string; locations: string[]; reviewed?: string; value?: number | boolean | null;
+};
+
+const signalLabels = new Map(SIGNALS.map(signal => [signalFields[signal.key], signal.label]));
+
+function findingsFor(company: Company): PolicyFinding[] {
+  return SIGNALS.map(signal => {
+    const field = signalFields[signal.key];
+    const evidence = company.benefit_evidence?.[field];
+    const finding = reviews.get(company.id)?.[field];
+    const locations = evidence?.locations ?? [];
+    const minimum = finding?.value_basis === 'minimum' && ['confirmed', 'contradicted'].includes(finding.status);
+    let state: FindingState = 'unresolved';
+    if (finding?.status === 'employee_report') {
+      state = 'reported';
+    } else if (evidence?.source_url) {
+      if (evidence.status === 'unavailable') state = locations.includes(company.country) ? 'unavailable' : 'otherScope';
+      else if (evidence.status === 'confirmed' || minimum) {
+        if (!locations.includes(company.country)) state = 'otherScope';
+        else if (minimum) state = 'minimum';
+        else state = 'local';
+      }
+    }
+    const groups = evidence?.employment_types?.filter(group => group !== 'See source and eligibility note');
+    return {
+      key: signal.key, label: signal.label, state, locations, value: company[field],
+      url: evidence?.source_url, note: evidence?.note, reviewed: evidence?.verified_at, eligible: groups?.join(', '),
+    };
+  });
 }
 
 function sourcesFor(company: (typeof COMPANIES)[number]): EvidenceSource[] {
@@ -53,9 +85,9 @@ function sourcesFor(company: (typeof COMPANIES)[number]): EvidenceSource[] {
   }
 
   return entries.map(([key, url]) => ({
-    label: signalLabels.get(key) ?? key.replaceAll('_', ' '),
+    label: signalLabels.get(key as keyof CareScoreInput) ?? key.replaceAll('_', ' '),
     url,
-    note: company.evidence_notes?.[key] ?? `Public source linked to the ${signalLabels.get(key) ?? key} signal.`,
+    note: company.evidence_notes?.[key] ?? `Public source linked to the ${signalLabels.get(key as keyof CareScoreInput) ?? key} signal.`,
   }));
 }
 
@@ -64,28 +96,32 @@ function sourcesFor(company: (typeof COMPANIES)[number]): EvidenceSource[] {
 // Every displayed score is recomputed below from the versioned formula.
 export const indexRecords: IndexRecord[] = COMPANIES
   .filter((company) => publicationStatus(company) === 'published')
-  .map((company) => ({
-    id: company.id,
-    name: company.name,
-    country: company.country,
-    industry: company.industry,
-    remotePolicy: company.remote_policy,
-    employeeReport: company.employee_report,
-    researchReview: company.research_review,
-    publicGuide: company.public_benefits_guide,
-    scope: `${company.employee_report ? `${company.employee_report.scope} · ` : ''}${company.remote_policy} · ${company.evidence ? `${Object.keys(company.evidence).length} signal sources linked` : 'signal sources being reconciled'}`,
-    status: company.employee_report && (company.research_review?.employee_reported_points ?? 0) > 0
-      ? 'Employee reported · pending review'
-      : company.research_review?.unresolved_signals
-        ? 'Research reviewed · provisional'
-        : company.research_review?.evidence_coverage_percent === 100
-          ? 'Employer confirmed'
-          : company.evidence ? 'Evidence reviewed' : 'Indexed',
-    lastReviewed: company.last_reviewed ?? '24 August 2026',
-    inputs: company,
-    sources: sourcesFor(company),
-    documentedLocalSignals: documentedLocalSignals(company),
-  }));
+  .map((company) => {
+    const findings = findingsFor(company);
+    return {
+      id: company.id,
+      name: company.name,
+      country: company.country,
+      industry: company.industry,
+      remotePolicy: company.remote_policy,
+      employeeReport: company.employee_report,
+      researchReview: company.research_review,
+      publicGuide: company.public_benefits_guide,
+      scope: `${company.employee_report ? `${company.employee_report.scope} · ` : ''}${company.remote_policy} · ${company.evidence ? `${Object.keys(company.evidence).length} signal sources linked` : 'signal sources being reconciled'}`,
+      status: company.employee_report && (company.research_review?.employee_reported_points ?? 0) > 0
+        ? 'Employee reported · pending review'
+        : company.research_review?.unresolved_signals
+          ? 'Research reviewed · provisional'
+          : company.research_review?.evidence_coverage_percent === 100
+            ? 'Employer confirmed'
+            : company.evidence ? 'Evidence reviewed' : 'Indexed',
+      lastReviewed: company.last_reviewed ?? '24 August 2026',
+      inputs: company,
+      sources: sourcesFor(company),
+      findings,
+      documentedLocalSignals: findings.filter(f => f.state === 'local' && !!f.value).map(f => f.key),
+    };
+  });
 
 export type ScoredIndexRecord = IndexRecord & {
   score: number;
@@ -113,4 +149,4 @@ export const pendingResearchCompanies = COMPANIES
   }));
 
 export const evidenceDisclaimer =
-  'Care Scores are based on publicly available employer information and evidence submitted by companies or employees. Employee reports are labelled separately and may be awaiting policy verification. Scores are reviewed monthly and may change when benefits or policies change. A score is a research aid, not an endorsement or a guarantee of an individual employee’s experience.';
+  'Care Scores are based on publicly available employer information and evidence submitted by companies or employees. Employee reports are labelled separately and may be awaiting policy verification. Each record carries a review date. New evidence can change the calculation even if the policy stays the same. Check your employing entity and eligibility in the linked terms.';

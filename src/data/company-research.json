@@ -2068,6 +2068,166 @@
     }
   },
   {
+    "id": "gitlab-ireland-ltd",
+    "searched": true,
+    "reviewed_at": "2026-11-29",
+    "summary": "GitLab Ireland Ltd describes maternity and adoptive salary top-ups for up to 16 weeks. The Irish entity also documents full-time medical coverage and conditional pay on carer’s leave. Its handbook links the company-wide paid parental policy for new parents.",
+    "sources": [
+      {
+        "url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/",
+        "title": "GitLab Ireland Ltd benefits",
+        "scope": "Irish employing entity"
+      },
+      {
+        "url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave",
+        "title": "GitLab paid parental leave",
+        "scope": "Company-wide benefit referenced by the Irish entity"
+      },
+      {
+        "url": "https://www.gov.ie/en/department-of-social-protection/services/maternity-benefit/",
+        "title": "Maternity Benefit",
+        "scope": "Irish public benefit and eligibility"
+      },
+      {
+        "url": "https://www.workplacerelations.ie/media/d30fwkzq/maternity-leave-rights-guide.pdf",
+        "title": "Your maternity rights explained",
+        "scope": "Irish statutory salary baseline"
+      }
+    ],
+    "public_benefits_guide": {
+      "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#maternity-leave",
+      "market": "Ireland",
+      "eligibility": "GitLab Ireland Ltd employees taking maternity or adoptive leave",
+      "terms": "The handbook describes up to 16 weeks at full salary, including any applicable state benefit. Check individual eligibility and dates with the leave team.",
+      "reviewed_at": "2026-11-29"
+    },
+    "signals": {
+      "ivf_coverage": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "fertility_support": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "menopause_support": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "period_leave": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "maternity_leave_weeks": {
+        "status": "confirmed",
+        "value": 16,
+        "employment_types": [
+          "Employees"
+        ],
+        "note": "For eligible GitLab Ireland Ltd employees on maternity leave, the handbook provides a salary top-up for up to 16 weeks at full salary, including any applicable state Maternity Benefit. The remaining statutory leave has no documented full-pay promise in this review.",
+        "source_urls": [
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#maternity-leave",
+          "https://www.workplacerelations.ie/media/d30fwkzq/maternity-leave-rights-guide.pdf",
+          "https://www.gov.ie/en/department-of-social-protection/services/maternity-benefit/"
+        ]
+      },
+      "paternity_leave_weeks": {
+        "status": "confirmed",
+        "value": 16,
+        "employment_types": [
+          "Employees"
+        ],
+        "note": "The Irish handbook includes GitLab’s company-wide paid parental leave. Eligible employees of any gender can take up to 16 weeks at full pay within a year of a birth or adoption during employment, including applicable statutory payments. The local two-week statutory paternity top-up is not counted as additional weeks.",
+        "source_urls": [
+          "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave",
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#parents-leave",
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#paternity-leave"
+        ],
+        "paid_parental_leave": true
+      },
+      "childcare_support": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "caregiver_leave": {
+        "status": "confirmed",
+        "value": true,
+        "employment_types": [
+          "Employees"
+        ],
+        "note": "For qualifying carer’s leave to provide full-time care, GitLab Ireland Ltd describes full salary for the first 25 working days if the employee receives the state benefit. The leave team requires the Department’s decision on care needs.",
+        "source_urls": [
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#carers-leave"
+        ]
+      },
+      "adoption_support": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish handbook describes up to 16 weeks of full salary on adoptive leave. Separate financial assistance for adoption expenses remains unverified.",
+        "source_urls": [
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#adoptive-leave"
+        ]
+      },
+      "return_to_work_program": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "women_leadership_percent": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "equal_pay_audited": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "pay_transparency": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "health_insurance": {
+        "status": "confirmed",
+        "value": true,
+        "employment_types": [
+          "Full-time employees"
+        ],
+        "note": "GitLab Ireland Ltd covers the VHI private medical premiums for full-time employees and eligible dependants. New hires can enrol from their hire date. Plan coverage and dependant eligibility conditions apply.",
+        "source_urls": [
+          "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#private-medical-insurance"
+        ]
+      },
+      "mental_health_budget": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      },
+      "learning_budget": {
+        "status": "unknown",
+        "value": null,
+        "note": "The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "source_urls": []
+      }
+    }
+  },
+  {
     "id": "twilio",
     "reviewed_at": "2026-09-25",
     "searched": true,

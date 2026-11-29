@@ -1,7 +1,7 @@
 {
   "schema_version": "carefolio-index-feed/v2",
   "care_score_version": "1.1.0",
-  "generated_at": "2026-11-29T00:52:50.715Z",
+  "generated_at": "2026-11-29T01:15:44.265Z",
   "companies": [
     {
       "id": "microsoft",
@@ -5965,6 +5965,263 @@
       "evidence_status": "Research reviewed · provisional"
     },
     {
+      "id": "gitlab-ireland-ltd",
+      "parent_company_id": "gitlab",
+      "name": "GitLab Ireland Ltd",
+      "industry": "Technology",
+      "country": "Ireland",
+      "remote_policy": "Fully Remote",
+      "website": "https://about.gitlab.com/jobs",
+      "maternity_leave_weeks": 16,
+      "paternity_leave_weeks": 16,
+      "women_leadership_percent": null,
+      "ivf_coverage": false,
+      "fertility_support": false,
+      "childcare_support": false,
+      "caregiver_leave": true,
+      "adoption_support": false,
+      "learning_budget": false,
+      "health_insurance": true,
+      "menopause_support": false,
+      "period_leave": false,
+      "return_to_work_program": false,
+      "equal_pay_audited": false,
+      "pay_transparency": false,
+      "mental_health_budget": false,
+      "carefolio_score": 27,
+      "verification_status": "verified",
+      "evidence": {
+        "maternity_leave_weeks": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#maternity-leave",
+        "paternity_leave_weeks": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave",
+        "caregiver_leave": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#carers-leave",
+        "adoption_support": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#adoptive-leave",
+        "health_insurance": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#private-medical-insurance"
+      },
+      "evidence_notes": {
+        "ivf_coverage": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "fertility_support": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "menopause_support": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "period_leave": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "maternity_leave_weeks": "For eligible GitLab Ireland Ltd employees on maternity leave, the handbook provides a salary top-up for up to 16 weeks at full salary, including any applicable state Maternity Benefit. The remaining statutory leave has no documented full-pay promise in this review.",
+        "paternity_leave_weeks": "The Irish handbook includes GitLab’s company-wide paid parental leave. Eligible employees of any gender can take up to 16 weeks at full pay within a year of a birth or adoption during employment, including applicable statutory payments. The local two-week statutory paternity top-up is not counted as additional weeks.",
+        "childcare_support": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "caregiver_leave": "For qualifying carer’s leave to provide full-time care, GitLab Ireland Ltd describes full salary for the first 25 working days if the employee receives the state benefit. The leave team requires the Department’s decision on care needs.",
+        "adoption_support": "Unresolved; not evidence of absence. The Irish handbook describes up to 16 weeks of full salary on adoptive leave. Separate financial assistance for adoption expenses remains unverified.",
+        "return_to_work_program": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "women_leadership_percent": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "equal_pay_audited": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "pay_transparency": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "health_insurance": "GitLab Ireland Ltd covers the VHI private medical premiums for full-time employees and eligible dependants. New hires can enrol from their hire date. Plan coverage and dependant eligibility conditions apply.",
+        "mental_health_budget": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal.",
+        "learning_budget": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+      },
+      "public_benefits_guide": {
+        "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#maternity-leave",
+        "market": "Ireland",
+        "eligibility": "GitLab Ireland Ltd employees taking maternity or adoptive leave",
+        "terms": "The handbook describes up to 16 weeks at full salary, including any applicable state benefit. Check individual eligibility and dates with the leave team.",
+        "reviewed_at": "2026-11-29"
+      },
+      "last_reviewed": "2026-11-29",
+      "benefit_evidence": {
+        "ivf_coverage": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "fertility_support": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "menopause_support": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "period_leave": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "maternity_leave_weeks": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#maternity-leave",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "Employees"
+          ],
+          "verified_at": "2026-11-29",
+          "value": 16,
+          "note": "For eligible GitLab Ireland Ltd employees on maternity leave, the handbook provides a salary top-up for up to 16 weeks at full salary, including any applicable state Maternity Benefit. The remaining statutory leave has no documented full-pay promise in this review."
+        },
+        "paternity_leave_weeks": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/leave-types/#gitlab-parental-leave",
+          "locations": [
+            "Ireland"
+          ],
+          "paid_parental_leave": true,
+          "employment_types": [
+            "Employees"
+          ],
+          "verified_at": "2026-11-29",
+          "value": 16,
+          "note": "The Irish handbook includes GitLab’s company-wide paid parental leave. Eligible employees of any gender can take up to 16 weeks at full pay within a year of a birth or adoption during employment, including applicable statutory payments. The local two-week statutory paternity top-up is not counted as additional weeks."
+        },
+        "childcare_support": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "caregiver_leave": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#carers-leave",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "Employees"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "For qualifying carer’s leave to provide full-time care, GitLab Ireland Ltd describes full salary for the first 25 working days if the employee receives the state benefit. The leave team requires the Department’s decision on care needs."
+        },
+        "adoption_support": {
+          "status": "unknown",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#adoptive-leave",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish handbook describes up to 16 weeks of full salary on adoptive leave. Separate financial assistance for adoption expenses remains unverified."
+        },
+        "return_to_work_program": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "women_leadership_percent": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "equal_pay_audited": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "pay_transparency": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "health_insurance": {
+          "status": "confirmed",
+          "source_url": "https://handbook.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/gitlab-ireland-ltd/#private-medical-insurance",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "Full-time employees"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "GitLab Ireland Ltd covers the VHI private medical premiums for full-time employees and eligible dependants. New hires can enrol from their hire date. Plan coverage and dependant eligibility conditions apply."
+        },
+        "mental_health_budget": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        },
+        "learning_budget": {
+          "status": "unknown",
+          "locations": [
+            "Ireland"
+          ],
+          "employment_types": [
+            "See source and eligibility note"
+          ],
+          "verified_at": "2026-11-29",
+          "note": "Unresolved; not evidence of absence. The Irish entity review has yet to establish the qualifying terms for this signal."
+        }
+      },
+      "research_review": {
+        "reviewed_at": "2026-11-29",
+        "summary": "GitLab Ireland Ltd describes maternity and adoptive salary top-ups for up to 16 weeks. The Irish entity also documents full-time medical coverage and conditional pay on carer’s leave. Its handbook links the company-wide paid parental policy for new parents.",
+        "source_supported_points": 27,
+        "employee_reported_points": 0,
+        "evidence_backed_points": 27,
+        "evidence_coverage_percent": 100,
+        "unresolved_signals": 12
+      },
+      "rank": 24,
+      "evidence_status": "Research reviewed · provisional"
+    },
+    {
       "id": "jnj",
       "name": "Johnson & Johnson",
       "industry": "Healthcare",
@@ -6231,7 +6488,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 12
       },
-      "rank": 24,
+      "rank": 25,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -6477,7 +6734,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 11
       },
-      "rank": 25,
+      "rank": 26,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -6721,7 +6978,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 26,
+      "rank": 27,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -6991,7 +7248,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 14
       },
-      "rank": 27,
+      "rank": 28,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -7238,7 +7495,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 28,
+      "rank": 29,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -7485,7 +7742,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 12
       },
-      "rank": 29,
+      "rank": 30,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -7755,7 +8012,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 30,
+      "rank": 31,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -7999,7 +8256,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 14
       },
-      "rank": 31,
+      "rank": 32,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -8257,7 +8514,7 @@
         "evidence_coverage_percent": 9,
         "unresolved_signals": 15
       },
-      "rank": 32,
+      "rank": 33,
       "evidence_status": "Employee reported · pending review"
     },
     {
@@ -8501,7 +8758,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 33,
+      "rank": 34,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -8771,7 +9028,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 14
       },
-      "rank": 34,
+      "rank": 35,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -9015,7 +9272,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 35,
+      "rank": 36,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -9259,7 +9516,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 12
       },
-      "rank": 36,
+      "rank": 37,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -9505,7 +9762,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 12
       },
-      "rank": 37,
+      "rank": 38,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -9753,7 +10010,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 12
       },
-      "rank": 38,
+      "rank": 39,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -10021,7 +10278,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 39,
+      "rank": 40,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -10265,7 +10522,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 40,
+      "rank": 41,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -10509,7 +10766,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 41,
+      "rank": 42,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -10777,7 +11034,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 42,
+      "rank": 43,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -11045,7 +11302,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 43,
+      "rank": 44,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -11313,7 +11570,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 44,
+      "rank": 45,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -11581,7 +11838,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 45,
+      "rank": 46,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -11851,7 +12108,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 14
       },
-      "rank": 46,
+      "rank": 47,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -12127,7 +12384,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 47,
+      "rank": 48,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -12369,7 +12626,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 14
       },
-      "rank": 48,
+      "rank": 49,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -12609,7 +12866,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 14
       },
-      "rank": 49,
+      "rank": 50,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -12849,7 +13106,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 14
       },
-      "rank": 50,
+      "rank": 51,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -13119,7 +13376,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 13
       },
-      "rank": 51,
+      "rank": 52,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -13359,7 +13616,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 14
       },
-      "rank": 52,
+      "rank": 53,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -13627,7 +13884,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 53,
+      "rank": 54,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -13867,7 +14124,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 54,
+      "rank": 55,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -14110,7 +14367,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 55,
+      "rank": 56,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -14378,7 +14635,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 56,
+      "rank": 57,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -14647,7 +14904,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 57,
+      "rank": 58,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -14916,7 +15173,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 58,
+      "rank": 59,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -15184,7 +15441,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 59,
+      "rank": 60,
       "evidence_status": "Research reviewed · provisional"
     },
     {
@@ -15426,7 +15683,7 @@
         "evidence_coverage_percent": 100,
         "unresolved_signals": 15
       },
-      "rank": 60,
+      "rank": 61,
       "evidence_status": "Research reviewed · provisional"
     }
   ],

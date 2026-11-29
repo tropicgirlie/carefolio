@@ -58,6 +58,10 @@ assert.equal(feed.care_score_version, score.CARE_SCORE_VERSION);
 assert.equal(feed.companies.length, scoredIndexRecords.length);
 assert.ok(feed.companies.length > 0);
 assert.equal(new Set(feed.companies.map(c => c.id)).size, feed.companies.length, 'Duplicate company IDs');
+const eurofins = scoredIndexRecords.find(record => record.id === 'eurofins-ireland');
+assert(!eurofins.documentedLocalSignals.includes('maternity'), 'An employee report alone cannot match a documented local policy filter');
+assert(!eurofins.documentedLocalSignals.includes('women_leaders'), 'A group-wide statistic cannot establish a local practice');
+assert(scoredIndexRecords.find(record => record.id === 'gitlab-france-sas').documentedLocalSignals.includes('health'));
 for (const [index, company] of feed.companies.entries()) {
   assert.ok(company.carefolio_score > 0, `Zero score must stay unpublished: ${company.id}`);
   const record = scoredIndexRecords[index];

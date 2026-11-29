@@ -21,12 +21,25 @@ export type IndexRecord = {
   lastReviewed: string;
   inputs: CareScoreInput;
   sources: EvidenceSource[];
+  documentedLocalSignals: string[];
   employeeReport?: (typeof COMPANIES)[number]['employee_report'];
   researchReview?: (typeof COMPANIES)[number]['research_review'];
   publicGuide?: (typeof COMPANIES)[number]['public_benefits_guide'];
 };
 
 const signalLabels = new Map(SIGNALS.map((signal) => [signal.key, signal.label]));
+
+// A directory filter asks for published evidence in the reviewed market. The
+// research score may additionally include group statistics or employee reports.
+function documentedLocalSignals(company: (typeof COMPANIES)[number]): string[] {
+  const localInputs: Record<string, number | boolean> = {};
+  for (const [key, evidence] of Object.entries(company.benefit_evidence ?? {})) {
+    if (evidence.status !== 'confirmed' || !evidence.source_url || !evidence.locations?.includes(company.country)) continue;
+    const value = company[key as keyof typeof company];
+    if (typeof value === 'number' || typeof value === 'boolean') localInputs[key] = value;
+  }
+  return breakdown(localInputs).signals.filter(signal => signal.earned > 0).map(signal => signal.key);
+}
 
 function sourcesFor(company: (typeof COMPANIES)[number]): EvidenceSource[] {
   const entries = Object.entries(company.evidence ?? {});
@@ -71,6 +84,7 @@ export const indexRecords: IndexRecord[] = COMPANIES
     lastReviewed: company.last_reviewed ?? '24 August 2026',
     inputs: company,
     sources: sourcesFor(company),
+    documentedLocalSignals: documentedLocalSignals(company),
   }));
 
 export type ScoredIndexRecord = IndexRecord & {

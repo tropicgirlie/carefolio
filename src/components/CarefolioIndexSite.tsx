@@ -73,7 +73,7 @@ function DirectoryFilters({ onChange }: { onChange: (filters: { query: string; s
     <label className="cf-search"><Search size={16} /><span className="sr-only">Search company</span><input value={filters.query} onChange={(event) => update('query', event.target.value)} placeholder="Search companies" /></label>
     <label><span>Minimum score</span><select value={filters.score} onChange={(event) => update('score', event.target.value)}><option value="all">Any score</option><option value="60">Listed, 60+</option><option value="75">Rising Star, 75+</option><option value="90">Gold Tier, 90+</option></select></label>
     <label><span>Country</span><select value={filters.country} onChange={(event) => update('country', event.target.value)}><option value="all">All countries</option>{[...new Set(scoredIndexRecords.map((record) => record.country))].map((country) => <option key={country}>{country}</option>)}</select></label>
-    <label><span>Benefit</span><select value={filters.benefit} onChange={(event) => update('benefit', event.target.value)}><option value="all">Any evidence</option>{SIGNALS.map((signal) => <option value={signal.key} key={signal.key}>{signal.label}</option>)}</select></label>
+    <label><span>Documented local policy or practice</span><select value={filters.benefit} onChange={(event) => update('benefit', event.target.value)}><option value="all">Any evidence</option>{SIGNALS.map((signal) => <option value={signal.key} key={signal.key}>{signal.label}</option>)}</select></label>
   </div>;
 }
 
@@ -89,7 +89,7 @@ function DirectoryBlock({ title = 'Ranked company evidence', intro = `A local sn
     const minScore = filters.score === 'all' ? 0 : Number(filters.score);
     return (!query || record.name.toLowerCase().includes(query) || record.industry.toLowerCase().includes(query)) &&
       record.score >= minScore && (filters.country === 'all' || record.country === filters.country) &&
-      (filters.benefit === 'all' || record.signals.some((signal) => signal.key === filters.benefit && signal.earned > 0));
+      (filters.benefit === 'all' || record.documentedLocalSignals.includes(filters.benefit));
   }), [filters]);
   return <section className="cf-directory-section" id="directory"><div className="cf-frame"><div className="cf-section-head"><div><p className="cf-eyebrow">Public index</p><h2>{title}</h2></div><p>{intro}</p></div><DirectoryFilters onChange={setFilters} /><DirectoryTable records={records} /><p className="cf-directory-note">Records below 60 remain visible as evidence files but carry the “Below the current listing threshold” tier. Evidence reviewed means a signal-level public link is available. Indexed records retain their researched profile while Carefolio reconciles the source ledger.</p></div></section>;
 }

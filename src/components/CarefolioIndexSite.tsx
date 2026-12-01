@@ -157,7 +157,7 @@ function PolicyList({ title, findings }: { title: string; findings: PolicyFindin
       {f.state === 'minimum' && <strong>Documented minimum · full entitlement unresolved</strong>}
       {f.note && f.state !== 'reported' && <p>{f.note}</p>}
       {f.state === 'reported' && <p>Reported by an employee. Employer policy verification is pending.</p>}
-      <small>{f.locations.join(', ') || 'Scope awaiting confirmation'} · {f.eligible ? `Eligible group: ${f.eligible}` : 'Check eligibility for your role'}
+      <small>{f.locations.join(', ') || 'Scope awaiting confirmation'} · {f.eligible ? `Eligible group: ${f.eligible}` : 'Ask the employer whether your role qualifies'}
         {f.reviewed && <> · Reviewed <time dateTime={f.reviewed}>{f.reviewed}</time></>}</small>
       {f.url && f.state !== 'reported' && <a href={f.url} rel="noreferrer" target="_blank">Read source <ExternalLink size={13} /></a>}
     </article>)}</section>;
@@ -194,8 +194,11 @@ export function CompanyEvidencePage({ record }: { record: ScoredIndexRecord }) {
         <PolicyList title="Employee reports awaiting policy verification" findings={find('reported')} />
         <PolicyList title="Documented exclusions" findings={find('unavailable')} />
         {!!unknown.length && <details className="cf-policy-details"><summary>Still to verify · {unknown.length} topics</summary>
-          <p>Carefolio needs more evidence to establish whether these benefits or practices apply.</p>
-          <ul>{unknown.map(f => <li key={f.key}>{f.label}</li>)}</ul>
+          <p>Carefolio hasn’t confirmed these topics for {record.name} in {record.country}. If you have a current local policy, <Link to="/corrections">share it for review</Link>.</p>
+          <ul>{unknown.map(f => <li key={f.key}>{f.label}{f.url && <>
+            {f.note && <p>{f.note.replace(/^Unresolved; not evidence of absence\.\s*/i, '')}</p>}
+            <a href={f.url} target="_blank" rel="noreferrer">Source reviewed <ExternalLink size={13} /></a>
+          </>}</li>)}</ul>
         </details>}
       </div>
       <aside className="cf-evidence-aside">

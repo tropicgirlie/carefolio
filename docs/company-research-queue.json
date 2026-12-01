@@ -33,22 +33,6 @@
       "reason": "Research review pending"
     },
     {
-      "id": "intercom",
-      "name": "Intercom",
-      "country": "Ireland",
-      "website": "https://www.intercom.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "zoom",
-      "name": "Zoom",
-      "country": "USA",
-      "website": "https://careers.zoom.us",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
       "id": "typeform",
       "name": "Typeform",
       "country": "Spain",
@@ -65,146 +49,10 @@
       "reason": "Research review pending"
     },
     {
-      "id": "equinix-inc",
-      "name": "Equinix",
-      "country": "USA",
-      "website": "https://careers.equinix.com",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "liberty-mutual-insurance",
-      "name": "Liberty Mutual Insurance",
-      "country": "USA",
-      "website": "https://jobs.libertymutualgroup.com",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
       "id": "contentful",
       "name": "Contentful",
       "country": "Germany",
       "website": "https://www.contentful.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "kyndryl",
-      "name": "Kyndryl",
-      "country": "USA",
-      "website": "https://www.kyndryl.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "oscar-health",
-      "name": "Oscar Health",
-      "country": "USA",
-      "website": "https://www.hioscar.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "samsara-inc",
-      "name": "Samsara",
-      "country": "USA",
-      "website": "https://www.samsara.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "linear",
-      "name": "Linear",
-      "country": "USA",
-      "website": "https://linear.app/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "pipedrive",
-      "name": "Pipedrive",
-      "country": "Estonia",
-      "website": "https://www.pipedrive.com/en/jobs",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "remote",
-      "name": "Remote",
-      "country": "Netherlands",
-      "website": "https://remote.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "applied-materials",
-      "name": "Applied Materials",
-      "country": "USA",
-      "website": "https://www.appliedmaterials.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "broadridge",
-      "name": "Broadridge",
-      "country": "USA",
-      "website": "https://www.broadridge.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "ensono",
-      "name": "Ensono",
-      "country": "USA",
-      "website": "https://www.ensono.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "forcepoint",
-      "name": "Forcepoint",
-      "country": "USA",
-      "website": "https://www.forcepoint.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "ge-vernova",
-      "name": "GE Vernova",
-      "country": "USA",
-      "website": "https://careers.gevernova.com",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "henry-schein",
-      "name": "Henry Schein",
-      "country": "USA",
-      "website": "https://www.henryschein.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "hitachi-energy",
-      "name": "Hitachi Energy",
-      "country": "Sweden",
-      "website": "https://www.hitachienergy.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "keeptruckin",
-      "name": "Motive (KeepTruckin)",
-      "country": "USA",
-      "website": "https://gomotive.com/careers",
-      "status": "research_pending",
-      "reason": "Research review pending"
-    },
-    {
-      "id": "labcorp",
-      "name": "Labcorp",
-      "country": "USA",
-      "website": "https://careers.labcorp.com",
       "status": "research_pending",
       "reason": "Research review pending"
     },
@@ -231,14 +79,6 @@
       "website": "https://www.angeheuert.de",
       "status": "research_pending",
       "reason": "No scored benefit evidence yet"
-    },
-    {
-      "id": "aoe-solutions-gmbh",
-      "name": "AOE Solutions GmbH",
-      "country": "Germany",
-      "website": "https://www.aoe.com",
-      "status": "research_pending",
-      "reason": "Research review pending"
     },
     {
       "id": "bbht-beratungsgesellschaft-mbh-co-kg",
@@ -277,14 +117,6 @@
       "name": "DatAds",
       "country": "Germany",
       "website": "https://www.datads.io",
-      "status": "research_pending",
-      "reason": "No scored benefit evidence yet"
-    },
-    {
-      "id": "easybill-gmbh",
-      "name": "easybill GmbH",
-      "country": "Germany",
-      "website": "https://www.easybill.de",
       "status": "research_pending",
       "reason": "No scored benefit evidence yet"
     },

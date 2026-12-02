@@ -145,6 +145,10 @@ export function Footer(_props: FooterProps) {
               >
                 blog.luana.systems
               </FooterLink>
+
+              <FooterLink href="https://buymeacoffee.com/luana.designs" external>
+                Buy me a coffee
+              </FooterLink>
             </nav>
           </div>
         </div>

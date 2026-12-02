@@ -37,7 +37,18 @@ function SiteHeader() {
 }
 
 function Footer() {
-  return <footer className="cf-footer"><div className="cf-frame"><Logo /><p>Carefolio Index is an independent research framework for understanding the conditions around work.</p><div><Link to="/methodology">Care Score v{CARE_SCORE_VERSION}</Link><Link to="/corrections">Corrections process</Link><Link to="/privacy">Privacy</Link></div></div></footer>;
+  return <footer className="cf-footer">
+    <div className="cf-frame">
+      <Logo />
+      <p>Carefolio Index is an independent research framework for understanding the conditions around work. It’s free to use. If you find it useful, you can support the research.</p>
+      <div>
+        <Link to="/methodology">Care Score v{CARE_SCORE_VERSION}</Link>
+        <Link to="/corrections">Corrections process</Link>
+        <Link to="/privacy">Privacy</Link>
+        <a href="https://buymeacoffee.com/luana.designs" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>
+      </div>
+    </div>
+  </footer>;
 }
 
 function Layout({ children }: { children: React.ReactNode }) {

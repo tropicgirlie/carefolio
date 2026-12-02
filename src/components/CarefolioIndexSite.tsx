@@ -87,6 +87,20 @@ function ScoreMark({ score, compact = false }: { score: number; compact?: boolea
 const alphabeticRecords = [...scoredIndexRecords].sort((a, b) => a.name.localeCompare(b.name) || a.country.localeCompare(b.country));
 const countries = [...new Set(alphabeticRecords.map(record => record.country))].sort();
 
+function ReviewTag({ label }: { label: 'Reviewed' | 'Awaiting review' | 'Self-reported' }) {
+  return <span className="cf-review-tag" data-reviewed={label === 'Reviewed'}>{label}</span>;
+}
+
+function profileReviewLabel(record: ScoredIndexRecord) {
+  if (record.findings.some(f => ['local', 'minimum', 'unavailable'].includes(f.state))) return 'Reviewed';
+  if (record.findings.some(f => f.state === 'reported')) return 'Self-reported';
+  return 'Awaiting review';
+}
+
+function reportLink(record: ScoredIndexRecord) {
+  return '/corrections?' + new URLSearchParams({ company: record.name, country: record.country });
+}
+
 function DirectoryBlock() {
   const [query, setQuery] = useState('');
   const [country, setCountry] = useState('');
@@ -119,7 +133,7 @@ function DirectoryBlock() {
         return <Link className="cf-company-row cf-policy-grid" to={`/companies/${record.id}`} key={record.id}>
           <span><b>{record.name}</b><small>{record.country} · {record.industry}</small></span>
           <span>{shown.length ? shown.map(f => f.label).join(' · ') : 'Local policy details awaiting confirmation'}</span>
-          <time dateTime={record.lastReviewed}>{record.lastReviewed}</time><ArrowRight aria-hidden="true" size={16} />
+          <span className="cf-review-date"><ReviewTag label={profileReviewLabel(record)} />{record.researchReview?.reviewed_at && <time dateTime={record.researchReview.reviewed_at}>{record.researchReview.reviewed_at}</time>}</span><ArrowRight aria-hidden="true" size={16} />
         </Link>;
       })}
       {!records.length && <div className="cf-empty"><p>No matching documented policy yet.</p><span>Try another country or topic.</span></div>}
@@ -153,12 +167,12 @@ function PolicyList({ title, findings }: { title: string; findings: PolicyFindin
   if (!findings.length) return null;
   return <section className="cf-signal-group cf-policy-list"><h2>{title}</h2>{findings.map(f =>
     <article className="cf-policy-finding" key={f.key}>
-      <h3>{f.label}</h3>
+      <h3>{f.label} <ReviewTag label={f.state === 'reported' ? 'Self-reported' : 'Reviewed'} /></h3>
       {f.state === 'minimum' && <strong>Documented minimum · full entitlement unresolved</strong>}
       {f.note && f.state !== 'reported' && <p>{f.note}</p>}
       {f.state === 'reported' && <p>Reported by an employee. Employer policy verification is pending.</p>}
       <small>{f.locations.join(', ') || 'Scope awaiting confirmation'} · {f.eligible ? `Eligible group: ${f.eligible}` : 'Ask the employer whether your role qualifies'}
-        {f.reviewed && <> · Reviewed <time dateTime={f.reviewed}>{f.reviewed}</time></>}</small>
+        {f.reviewed && f.state !== 'reported' && <> · Reviewed <time dateTime={f.reviewed}>{f.reviewed}</time></>}</small>
       {f.url && f.state !== 'reported' && <a href={f.url} rel="noreferrer" target="_blank">Read source <ExternalLink size={13} /></a>}
     </article>)}</section>;
 }
@@ -173,7 +187,7 @@ export function CompanyEvidencePage({ record }: { record: ScoredIndexRecord }) {
     <section className="cf-company-head"><div className="cf-frame">
       <Link className="cf-back" to="/directory">← Employer directory</Link>
       <p className="cf-eyebrow">{record.industry} · {record.country}</p><h1>{record.name}</h1>
-      <p>Policy evidence for {record.country} · Last reviewed <time dateTime={record.lastReviewed}>{record.lastReviewed}</time></p>
+      <p><ReviewTag label={profileReviewLabel(record)} /> Policy evidence for {record.country}{review?.reviewed_at && <> · Last source check <time dateTime={review.reviewed_at}>{review.reviewed_at}</time></>}</p>
     </div></section>
     <section className="cf-company-body"><div className="cf-frame cf-company-columns">
       <div>
@@ -193,8 +207,8 @@ export function CompanyEvidencePage({ record }: { record: ScoredIndexRecord }) {
         <PolicyList title="Group or other-market evidence" findings={find('otherScope')} />
         <PolicyList title="Employee reports awaiting policy verification" findings={find('reported')} />
         <PolicyList title="Documented exclusions" findings={find('unavailable')} />
-        {!!unknown.length && <details className="cf-policy-details"><summary>Still to verify · {unknown.length} topics</summary>
-          <p>Carefolio hasn’t confirmed these topics for {record.name} in {record.country}. If you have a current local policy, <Link to="/corrections">share it for review</Link>.</p>
+        {!!unknown.length && <details className="cf-policy-details"><summary>Awaiting review · {unknown.length} topics</summary>
+          <p>Carefolio hasn’t confirmed these topics for {record.name} in {record.country}. If you have a current local policy, <Link to={reportLink(record)}>share it for review</Link>.</p>
           <ul>{unknown.map(f => <li key={f.key}>{f.label}{f.url && <>
             {f.note && <p>{f.note.replace(/^Unresolved; not evidence of absence\.\s*/i, '')}</p>}
             <a href={f.url} target="_blank" rel="noreferrer">Source reviewed <ExternalLink size={13} /></a>
@@ -216,7 +230,7 @@ export function CompanyEvidencePage({ record }: { record: ScoredIndexRecord }) {
           </div>)}
           <Link to="/methodology">Read the methodology</Link>
         </details>
-        <Link to="/corrections">Suggest a correction to this record <ArrowRight size={14} /></Link>
+        <Link to={reportLink(record)}>Ask a question or report a policy <ArrowRight size={14} /></Link>
       </aside>
     </div></section>
   </Layout>;
@@ -226,7 +240,41 @@ export function CompanyRoute() { const { id } = useParams(); const record = scor
 
 export function MethodologyPage() { return <Layout><section className="cf-page-head"><div className="cf-frame"><p className="cf-eyebrow">Care Score v{CARE_SCORE_VERSION}</p><h1>The complete methodology</h1><p>The Care Score is a deterministic calculation. Care Score = round(earned points ÷ {MAX_RAW_TOTAL} × 100). The calculation can include a documented minimum or a labelled employee report. A missing finding adds zero points. The leave calculation uses duration only, so the profile gives the pay rate separately when available. Use the source and its scope to assess a benefit.</p></div></section><section className="cf-method-grid"><div className="cf-frame">{GROUPS.map((group, groupIndex) => <section key={group}><header><span style={{ background: signalColors[groupIndex] }}>{String(groupIndex + 1).padStart(2, '0')}</span><h2>{group}</h2></header>{SIGNALS.filter((signal) => signal.group === group).map((signal) => <div className="cf-method-signal" key={signal.key}><span>{signal.label}</span><b>{signal.weight} pts</b></div>)}</section>)}</div></section><section className="cf-method-rules"><div className="cf-frame"><div><p>Maternity leave: 26+ employer-paid weeks = 12 points; 16+ = 9; 12+ = 6; more than zero = 3. Paternity leave: 16+ employer-paid weeks = 8 points; 8+ = 6; 4+ = 4; more than zero = 2. Women in leadership: 50%+ = 8 points; 40%+ = 6; 30%+ = 4; more than zero = 2. Statutory leave is recorded as country context, not employer generosity.</p><p className="cf-eyebrow">Review rule</p><h2>Evidence can change inputs. It cannot change the formula.</h2></div><ol><li>We collect country- and entity-specific employer sources or labelled employee evidence.</li><li>A reviewer checks the claim, eligibility and whether it exceeds the legal minimum.</li><li>Unknown claims remain unknown and earn zero; they are never presented as confirmed absence.</li><li>Open the calculation on an employer profile to see how many points come from public sources and employee reports.</li></ol></div></section><section className="cf-disclaimer"><div className="cf-frame"><p>{evidenceDisclaimer}</p></div></section></Layout>; }
 
-export function CorrectionsPage() { return <Layout><section className="cf-page-head"><div className="cf-frame"><p className="cf-eyebrow">Evidence accountability</p><h1>Correct the record.</h1><p>Employers, employees and researchers can flag an inaccurate claim or supply a better public source. A correction does not change a score until evidence is reviewed.</p></div></section><section className="cf-corrections"><div className="cf-frame cf-corrections-grid"><div><h2>What to send</h2><ul><li>The company name and country or benefit scope</li><li>The signal you believe needs changing</li><li>A direct public link or employer evidence</li><li>Why the current record is inaccurate or out of date</li></ul></div><div><h2>What happens next</h2><ol><li>We log the evidence for the next review queue.</li><li>We compare it to the versioned signal definition.</li><li>Accepted evidence updates the record and recalculates the score.</li></ol><a className="cf-button" href="mailto:evidence@carefolio.io?subject=Carefolio%20Index%20correction">Submit evidence <ArrowRight size={16} /></a></div></div></section></Layout>; }
+export function CorrectionsPage() {
+  const params = new URLSearchParams(useLocation().search);
+  const context = (key: string) => (params.get(key) ?? '').replace(/[\r\n]+/g, ' ').trim().slice(0, 180);
+  const company = context('company');
+  const country = context('country');
+  const topic = context('topic');
+  const [kind, setKind] = useState('Policy or correction');
+  const subject = [kind, company, country].filter(Boolean).join(' · ');
+  const prompt = kind === 'Question' ? 'My question' : kind === 'Firsthand report' ? 'What I experienced' : 'Policy terms or correction';
+  const body = [`Employer: ${company}`, `Country: ${country}`, `Benefit: ${topic}`, '', prompt + ': ', 'Policy link or effective date, if known: '].join('\r\n');
+  const href = 'mailto:evidence@carefolio.io?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  return <Layout>
+    <section className="cf-page-head"><div className="cf-frame">
+      <h1>Ask a question or report a policy</h1>
+      <p>Share a policy, tell us about your experience or ask which terms apply to you.</p>
+    </div></section>
+    <section className="cf-corrections"><div className="cf-frame cf-corrections-grid">
+      <div><h2>Contact the research team</h2>
+        {(company || country || topic) && <p>{[company, country, topic].filter(Boolean).join(' · ')}</p>}
+        <label>What would you like to send?
+          <select className="cf-report-kind" value={kind} onChange={event => setKind(event.target.value)}>
+            <option>Policy or correction</option><option>Firsthand report</option><option>Question</option>
+          </select>
+        </label>
+        <a className="cf-button" href={href}>Open email draft <ArrowRight size={16} /></a>
+        <p>You can also write to <a href="mailto:evidence@carefolio.io">evidence@carefolio.io</a>.</p>
+      </div>
+      <div><h2>How we review reports</h2>
+        <p>Include the employer, country and benefit. A dated handbook or a public policy link helps us check who qualifies.</p>
+        <p>Our team reviews submissions before updating a public record. Firsthand accounts carry a “Self-reported” label while we check the policy. “Reviewed” means we checked a source for the scope shown.</p>
+      </div>
+    </div></section>
+  </Layout>;
+}
+
 
 export function EvidenceAdmin() { return <Layout><section className="cf-page-head cf-admin-head"><div className="cf-frame"><p className="cf-eyebrow">Private workspace</p><h1>Monthly evidence review</h1><p>Use this protected route to review sources, confirm scope and publish a recalculated result. Featured placement is not an evidence state and is never part of this workflow.</p></div></section><section className="cf-admin-workbench"><div className="cf-frame"><div className="cf-admin-tools"><b>Review queue · August 2026</b><button>Export review ledger</button></div>{scoredIndexRecords.map((record) => <article key={record.id}><div><span className="cf-status">{record.status}</span><h2>{record.name}</h2><p>{record.sources.length} public sources · last reviewed {record.lastReviewed}</p></div><ScoreMark score={record.score} compact /><div className="cf-admin-actions"><button>Open evidence</button><button className="primary">Start review</button></div></article>)}</div></section></Layout>; }
 

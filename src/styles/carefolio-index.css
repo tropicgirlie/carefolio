@@ -96,3 +96,8 @@
   .cf-policy-grid.cf-company-row > span, .cf-policy-grid.cf-company-row > time { grid-column: 1; }
   .cf-policy-grid.cf-company-row > svg { grid-column: 2; grid-row: 1; }
 }
+
+.cf-review-tag { display: inline-block; vertical-align: middle; padding: 3px 8px; border-radius: 12px; background: #f0ece4; color: #594f40; font: 600 12px/1.4 'Public Sans', sans-serif; white-space: nowrap; }
+.cf-review-tag[data-reviewed="true"] { background: #e2eee6; color: #265a3b; }
+.cf-company-row.cf-policy-grid > .cf-review-date { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; }
+.cf-report-kind { display: block; margin-top: 6px; padding: 8px 12px; border: 1px solid var(--cf-line); border-radius: 4px; background: white; color: var(--cf-ink); }
